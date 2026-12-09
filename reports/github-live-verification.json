@@ -16,7 +16,7 @@
     "author_visible": true,
     "ci_runs": [
       {
-        "conclusion": "failure",
+        "conclusion": "success",
         "name": "IdentityForge CI",
         "status": "completed"
       }
@@ -62,7 +62,7 @@
     "author_visible": true,
     "ci_runs": [
       {
-        "conclusion": "failure",
+        "conclusion": "success",
         "name": "ZeroTrust-IAM CI",
         "status": "completed"
       }
@@ -85,7 +85,7 @@
     "author_visible": true,
     "ci_runs": [
       {
-        "conclusion": "failure",
+        "conclusion": "success",
         "name": "PrivilegeGuard CI",
         "status": "completed"
       }
