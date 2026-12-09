@@ -325,3 +325,11 @@ M.Sc. Cyber Security — Manipal University Jaipur
 GitHub: [https://github.com/KD-2004](https://github.com/KD-2004)
 
 *IdentityForge is an educational enterprise IAM portfolio laboratory focused on identity governance, access management, privileged access, and identity security.*
+
+
+---
+
+## Contributors
+
+- [Kaushal Dholakiya (@KD-2004)](https://github.com/KD-2004) — Repository owner and project contributor.
+- [@ashuu19](https://github.com/ashuu19) — Project contributor and collaborator in development.
