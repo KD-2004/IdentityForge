@@ -324,6 +324,9 @@ Full command outputs and evidence live in [`TESTING.md`](./TESTING.md) and [`rep
 M.Sc. Cyber Security — Manipal University Jaipur  
 GitHub: [https://github.com/KD-2004](https://github.com/KD-2004)
 
+**Aryan Yadav** · M.Sc. Cyber Security — Manipal University Jaipur · [github.com/ashuu19](https://github.com/ashuu19)
+
+
 *IdentityForge is an educational enterprise IAM portfolio laboratory focused on identity governance, access management, privileged access, and identity security.*
 
 
@@ -333,3 +336,4 @@ GitHub: [https://github.com/KD-2004](https://github.com/KD-2004)
 
 - [Kaushal Dholakiya (@KD-2004)](https://github.com/KD-2004) — Repository owner and project contributor.
 - [Aryan Yadav (@ashuu19)](https://github.com/ashuu19) — Project contributor and collaborator in development.
+- 
