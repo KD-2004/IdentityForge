@@ -12,12 +12,12 @@
 
 ## Project Repositories & Demonstration Videos
 
-| Project | Repository URL | Narrated Demo & Highlight Videos (`v1.0.0` Releases) | Focus Area |
+| Project | Repository URL | Inline Playable GitHub Videos & Releases (`v1.0.0`) | Focus Area |
 | --- | --- | --- | --- |
-| **IdentityForge (Master)** | https://github.com/KD-2004/IdentityForge | [`identityforge-enterprise-demo.mp4`](https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-enterprise-demo.mp4) (`6m 28s`) · [`identityforge-highlight.mp4`](https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-highlight.mp4) (`61s`) | Full IGA + Federation + PAM + SIEM Integration |
-| **Identity360** | https://github.com/KD-2004/Identity360 | [`identity360-iga-demo.mp4`](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4) (`4m 09s`) · [`identity360-highlight.mp4`](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-highlight.mp4) (`53.5s`) | IGA, JML, RBAC, SoD, Access Certification, ITSM |
-| **ZeroTrust IAM** | https://github.com/KD-2004/ZeroTrust-IAM | [`zerotrust-iam-demo.mp4`](https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-demo.mp4) (`4m 13s`) · [`zerotrust-iam-highlight.mp4`](https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-highlight.mp4) (`57.1s`) | SSO, MFA, WebAuthn, SAML 2.0, OIDC, PKCE, OPA, SCIM |
-| **PrivilegeGuard** | https://github.com/KD-2004/PrivilegeGuard | [`privilegeguard-pam-demo.mp4`](https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-pam-demo.mp4) (`4m 14s`) · [`privilegeguard-highlight.mp4`](https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-highlight.mp4) (`54s`) | PAM, JIT, Dynamic Secrets, SSH Recording, SIEM |
+| **IdentityForge (Master)** | https://github.com/KD-2004/IdentityForge | **8 Inline Videos on README Front Page** (`6m 28s` Full + `61.0s` Highlight + all 3 pillars) · [Releases](https://github.com/KD-2004/IdentityForge/releases/tag/v1.0.0) | Full IGA + Federation + PAM + SIEM Integration |
+| **Identity360** | https://github.com/KD-2004/Identity360 | **2 Inline README Players** (`4m 09s` Full Demo + `53.5s` Highlight) · [Releases](https://github.com/KD-2004/Identity360/releases/tag/v1.0.0) | IGA, JML, RBAC, SoD, Access Certification, ITSM |
+| **ZeroTrust IAM** | https://github.com/KD-2004/ZeroTrust-IAM | **2 Inline README Players** (`4m 13s` Full Demo + `57.1s` Highlight) · [Releases](https://github.com/KD-2004/ZeroTrust-IAM/releases/tag/v1.0.0) | SSO, MFA, WebAuthn, SAML 2.0, OIDC, PKCE, OPA, SCIM |
+| **PrivilegeGuard** | https://github.com/KD-2004/PrivilegeGuard | **2 Inline README Players** (`4m 14s` Full Demo + `54.0s` Highlight) · [Releases](https://github.com/KD-2004/PrivilegeGuard/releases/tag/v1.0.0) | PAM, JIT, Dynamic Secrets, SSH Recording, SIEM |
 
 ---
 

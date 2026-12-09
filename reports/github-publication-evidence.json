@@ -2,8 +2,8 @@
   {
     "repo": "KD-2004/IdentityForge",
     "url": "https://github.com/KD-2004/IdentityForge",
-    "commit": "7e035832c70edc43e8df4356ace8febf04315bd0",
-    "ci_run_url": "https://github.com/KD-2004/IdentityForge/actions/runs/48364424566",
+    "commit": "4e86fc317cdde94d65c9984629085015f951de22",
+    "ci_run_url": "https://github.com/KD-2004/IdentityForge/actions/runs/48393965014",
     "tag": "v1.0.0",
     "release_url": "https://github.com/KD-2004/IdentityForge/releases/tag/v1.0.0",
     "assets": [
@@ -24,8 +24,8 @@
   {
     "repo": "KD-2004/Identity360",
     "url": "https://github.com/KD-2004/Identity360",
-    "commit": "2fe9fbacc1a57336a90e0fcba77349f1758b1985",
-    "ci_run_url": "https://github.com/KD-2004/Identity360/actions/runs/48364389594",
+    "commit": "961a3d2333c42c242b5527d7c79c68daf95fb9fe",
+    "ci_run_url": "https://github.com/KD-2004/Identity360/actions/runs/48393933249",
     "tag": "v1.0.0",
     "release_url": "https://github.com/KD-2004/Identity360/releases/tag/v1.0.0",
     "assets": [
@@ -46,8 +46,8 @@
   {
     "repo": "KD-2004/ZeroTrust-IAM",
     "url": "https://github.com/KD-2004/ZeroTrust-IAM",
-    "commit": "879f8f57e8ffa3150c83330862860d42b6656b25",
-    "ci_run_url": "https://github.com/KD-2004/ZeroTrust-IAM/actions/runs/48364402179",
+    "commit": "b6cc4ab47ed759a8ab14ceb4124b8e6ca67ba15f",
+    "ci_run_url": "https://github.com/KD-2004/ZeroTrust-IAM/actions/runs/48393943425",
     "tag": "v1.0.0",
     "release_url": "https://github.com/KD-2004/ZeroTrust-IAM/releases/tag/v1.0.0",
     "assets": [
@@ -68,8 +68,8 @@
   {
     "repo": "KD-2004/PrivilegeGuard",
     "url": "https://github.com/KD-2004/PrivilegeGuard",
-    "commit": "189cdb6e294dbaf24a61f4f902cc6c844aaaf149",
-    "ci_run_url": "https://github.com/KD-2004/PrivilegeGuard/actions/runs/48364413868",
+    "commit": "df00d05cef7fcfe350eae030c6f399886ed33422",
+    "ci_run_url": "https://github.com/KD-2004/PrivilegeGuard/actions/runs/48393953851",
     "tag": "v1.0.0",
     "release_url": "https://github.com/KD-2004/PrivilegeGuard/releases/tag/v1.0.0",
     "assets": [
