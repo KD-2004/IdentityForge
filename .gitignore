@@ -42,6 +42,7 @@ deployment/backups/*
 
 # Container / Runtime State & Recordings
 demo-videos/*.mp4
+demo-videos/**/*.mp4
 !demo-videos/.gitkeep
 recordings/
 session-recordings/
