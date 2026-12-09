@@ -75,110 +75,67 @@
 
 ## Live Demonstration Videos
 
-**All 4 Projects · Narrated `1920×1080` Full Walkthroughs & ~60s Recruiter Highlights** — All **8** videos are recorded live against running containers (`1920×1080` H.264, `44.1 kHz` AAC English voiceover + synchronized captions, zero exposed secrets) and hosted on each repository's official `v1.0.0` Release CDN alongside the animated GIF previews below. *(Click any video card, preview GIF, or link below to open the narrated MP4 directly.)*
+**Play Directly on GitHub — No Downloads Required:** All **8** narrated `720p` streamable MP4s (synchronized `Microsoft Mark` English voiceover + explanatory captions, zero exposed secrets) play directly inline on this page via GitHub's native video player.
 
-### 1. Ecosystem Hero Walkthrough — IdentityForge (`6m 28s` + `61s` Highlight)
+### 1. IdentityForge — Complete 15-Step Enterprise Integration
 
-<p align="center">
-  <a href="https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-enterprise-demo.mp4">
-    <img src="./docs/assets/thumbnails/identityforge-demo-thumb.png" alt="Play IdentityForge Complete 15-Scene Enterprise Demonstration Video" width="84%" />
-  </a>
-</p>
+**Full Enterprise Walkthrough (`6m 28s` · 15 live scenes):**
 
-<p align="center">
-  <a href="https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-enterprise-demo.mp4">
-    <img src="./docs/assets/thumbnails/identityforge-preview.gif" alt="IdentityForge Live Walkthrough Preview GIF" width="72%" />
-  </a>
-</p>
+https://github.com/user-attachments/assets/08ee948a-7d01-420e-b3fb-c85ad4fe5be1
 
-<p align="center">
-  <a href="https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-enterprise-demo.mp4"><strong>▶ Full Enterprise Demo (<code>6m 28s</code> · <code>17.92 MB</code>)</strong></a> ·
-  <a href="https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-highlight.mp4"><strong>⚡ Recruiter Highlight (<code>61.0s</code> · <code>2.74 MB</code>)</strong></a> ·
-  <a href="https://github.com/KD-2004/IdentityForge/releases/tag/v1.0.0">All Release Assets</a>
-</p>
+**Recruiter Highlight (`61.0s` · Ecosystem Executive Overview):**
 
-### 2. All-Project Narrated Video Gallery (`4` Full Walkthroughs + `4` 60s Highlights)
+https://github.com/user-attachments/assets/30ddcbc3-c6b0-4b87-840f-86a6e52e2c41
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <strong>IdentityForge — Master Enterprise Ecosystem</strong><br/>
-      <em>15 live scenes: Joiner → Keycloak SSO → PAM → Wazuh → Leaver</em><br/><br/>
-      <a href="https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-enterprise-demo.mp4">
-        <img src="./docs/assets/thumbnails/identityforge-demo-thumb.png" alt="IdentityForge Enterprise Walkthrough" width="96%" />
-      </a><br/>
-      <a href="https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-enterprise-demo.mp4"><strong>▶ Full Demo (6m 28s · 17.92 MB)</strong></a> ·
-      <a href="https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-highlight.mp4"><strong>⚡ 61s Highlight (2.74 MB)</strong></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <strong>Identity360 — Enterprise IGA &amp; Lifecycle</strong><br/>
-      <em>11 live scenes: JML, SoD blocking, midPoint, Reconciliation, GLPI</em><br/><br/>
-      <a href="https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4">
-        <img src="./docs/assets/thumbnails/identity360-demo-thumb.png" alt="Identity360 IGA Walkthrough" width="96%" />
-      </a><br/>
-      <a href="https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4"><strong>▶ Full Demo (4m 09s · 13.57 MB)</strong></a> ·
-      <a href="https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-highlight.mp4"><strong>⚡ 53.5s Highlight (2.60 MB)</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-enterprise-demo.mp4">
-        <img src="./docs/assets/thumbnails/identityforge-preview.gif" alt="IdentityForge Animated Preview" width="92%" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4">
-        <img src="./docs/assets/thumbnails/identity360-preview.gif" alt="Identity360 Animated Preview" width="92%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <strong>ZeroTrust IAM — Enterprise SSO, MFA &amp; ABAC</strong><br/>
-      <em>10 live scenes: Keycloak PKCE, Nextcloud SAML, Grafana OIDC, OPA</em><br/><br/>
-      <a href="https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-demo.mp4">
-        <img src="./docs/assets/thumbnails/zerotrust-iam-demo-thumb.png" alt="ZeroTrust IAM Walkthrough" width="96%" />
-      </a><br/>
-      <a href="https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-demo.mp4"><strong>▶ Full Demo (4m 13s · 12.03 MB)</strong></a> ·
-      <a href="https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-highlight.mp4"><strong>⚡ 57.1s Highlight (3.26 MB)</strong></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <strong>PrivilegeGuard — PAM, OpenBao &amp; Wazuh SIEM</strong><br/>
-      <em>11 live scenes: GLPI JIT, JumpServer SSH replay, OpenBao leases, Wazuh</em><br/><br/>
-      <a href="https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-pam-demo.mp4">
-        <img src="./docs/assets/thumbnails/privilegeguard-demo-thumb.png" alt="PrivilegeGuard PAM Walkthrough" width="96%" />
-      </a><br/>
-      <a href="https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-pam-demo.mp4"><strong>▶ Full Demo (4m 14s · 12.68 MB)</strong></a> ·
-      <a href="https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-highlight.mp4"><strong>⚡ 54.0s Highlight (2.90 MB)</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-demo.mp4">
-        <img src="./docs/assets/thumbnails/zerotrust-iam-preview.gif" alt="ZeroTrust IAM Animated Preview" width="92%" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-pam-demo.mp4">
-        <img src="./docs/assets/thumbnails/privilegeguard-preview.gif" alt="PrivilegeGuard Animated Preview" width="92%" />
-      </a>
-    </td>
-  </tr>
-</table>
+---
+
+### 2. Identity360 — Enterprise IGA & JML Lifecycle
+
+**Full IGA Walkthrough (`4m 09s` · 11 live scenes — JML, Samba AD, midPoint, SoD POL-003, GLPI):**
+
+https://github.com/user-attachments/assets/104cdb62-9c30-4633-a826-ea1ef27732c1
+
+**Recruiter Highlight (`53.5s` · Core Governance Highlights):**
+
+https://github.com/user-attachments/assets/867c66b0-6302-41bd-8936-8741814b8406
+
+---
+
+### 3. ZeroTrust IAM — Keycloak 26.8 SSO, MFA & OPA ABAC
+
+**Full ZeroTrust IAM Walkthrough (`4m 13s` · 10 live scenes — PKCE, LDAP, Nextcloud SAML, Grafana OIDC, OPA):**
+
+https://github.com/user-attachments/assets/7748e6bd-1894-4e72-b197-ddc2eab546bc
+
+**Recruiter Highlight (`57.1s` · SSO & Policy Enforcement Highlights):**
+
+https://github.com/user-attachments/assets/8b491e94-efeb-4d6f-b764-0ed3a01a252c
+
+---
+
+### 4. PrivilegeGuard — JumpServer CE, OpenBao & Wazuh SIEM
+
+**Full PAM Walkthrough (`4m 14s` · 11 live scenes — GLPI JIT, JumpServer SSH replay, OpenBao leases & rotation, Wazuh):**
+
+https://github.com/user-attachments/assets/de5fae77-38f2-417f-b586-78e62e9bd695
+
+**Recruiter Highlight (`54.0s` · Privileged Security Highlights):**
+
+https://github.com/user-attachments/assets/3e6499ec-a35e-473c-a528-ac6749020549
 
 <details>
-<summary>Complete 8-Video Technical Matrix (Resolution, Voiceover Audio, File Sizes &amp; Direct Links)</summary>
+<summary>Video Technical Specifications &amp; Optional High-Bitrate Release Copies (<code>1920×1080</code>)</summary>
 
-| Repository | Video Asset | Type | Duration | File Size | Streams / Audio | Direct Link |
-| --- | --- | --- | ---: | ---: | --- | --- |
-| [`IdentityForge`](https://github.com/KD-2004/IdentityForge) | `identityforge-enterprise-demo.mp4` | Full Walkthrough (15 scenes) | `6m 28s` (`388.0s`) | `17.92 MB` | `1920×1080` H.264 + `44.1 kHz` AAC | [Watch / Download](https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-enterprise-demo.mp4) |
-| [`IdentityForge`](https://github.com/KD-2004/IdentityForge) | `identityforge-highlight.mp4` | Recruiter Highlight (3 scenes) | `61.0s` | `2.74 MB` | `1920×1080` H.264 + `44.1 kHz` AAC | [Watch / Download](https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-highlight.mp4) |
-| [`Identity360`](https://github.com/KD-2004/Identity360) | `identity360-iga-demo.mp4` | Full Walkthrough (11 scenes) | `4m 09s` (`248.9s`) | `13.57 MB` | `1920×1080` H.264 + `44.1 kHz` AAC | [Watch / Download](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4) |
-| [`Identity360`](https://github.com/KD-2004/Identity360) | `identity360-highlight.mp4` | Recruiter Highlight (3 scenes) | `53.5s` | `2.60 MB` | `1920×1080` H.264 + `44.1 kHz` AAC | [Watch / Download](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-highlight.mp4) |
-| [`ZeroTrust-IAM`](https://github.com/KD-2004/ZeroTrust-IAM) | `zerotrust-iam-demo.mp4` | Full Walkthrough (10 scenes) | `4m 13s` (`253.4s`) | `12.03 MB` | `1920×1080` H.264 + `44.1 kHz` AAC | [Watch / Download](https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-demo.mp4) |
-| [`ZeroTrust-IAM`](https://github.com/KD-2004/ZeroTrust-IAM) | `zerotrust-iam-highlight.mp4` | Recruiter Highlight (3 scenes) | `57.1s` | `3.26 MB` | `1920×1080` H.264 + `44.1 kHz` AAC | [Watch / Download](https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-highlight.mp4) |
-| [`PrivilegeGuard`](https://github.com/KD-2004/PrivilegeGuard) | `privilegeguard-pam-demo.mp4` | Full Walkthrough (11 scenes) | `4m 14s` (`254.2s`) | `12.68 MB` | `1920×1080` H.264 + `44.1 kHz` AAC | [Watch / Download](https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-pam-demo.mp4) |
-| [`PrivilegeGuard`](https://github.com/KD-2004/PrivilegeGuard) | `privilegeguard-highlight.mp4` | Recruiter Highlight (3 scenes) | `54.0s` | `2.90 MB` | `1920×1080` H.264 + `44.1 kHz` AAC | [Watch / Download](https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-highlight.mp4) |
+| Repository | Video | Duration | Inline GitHub Stream Size | 1080p Release Archive (`v1.0.0`) |
+| --- | --- | ---: | ---: | --- |
+| [`IdentityForge`](https://github.com/KD-2004/IdentityForge) | Full Enterprise Walkthrough | `6m 28s` (`388.0s`) | `8.28 MB` (`1280×720`) | `17.92 MB` ([Release `v1.0.0`](https://github.com/KD-2004/IdentityForge/releases/tag/v1.0.0)) |
+| [`IdentityForge`](https://github.com/KD-2004/IdentityForge) | Recruiter Highlight | `61.0s` | `2.74 MB` (`1920×1080`) | `2.74 MB` ([Release `v1.0.0`](https://github.com/KD-2004/IdentityForge/releases/tag/v1.0.0)) |
+| [`Identity360`](https://github.com/KD-2004/Identity360) | Full IGA Walkthrough | `4m 09s` (`248.9s`) | `8.31 MB` (`1280×720`) | `13.57 MB` ([Release `v1.0.0`](https://github.com/KD-2004/Identity360/releases/tag/v1.0.0)) |
+| [`Identity360`](https://github.com/KD-2004/Identity360) | Recruiter Highlight | `53.5s` | `2.60 MB` (`1920×1080`) | `2.60 MB` ([Release `v1.0.0`](https://github.com/KD-2004/Identity360/releases/tag/v1.0.0)) |
+| [`ZeroTrust-IAM`](https://github.com/KD-2004/ZeroTrust-IAM) | Full ZeroTrust Walkthrough | `4m 13s` (`253.4s`) | `8.19 MB` (`1280×720`) | `12.03 MB` ([Release `v1.0.0`](https://github.com/KD-2004/ZeroTrust-IAM/releases/tag/v1.0.0)) |
+| [`ZeroTrust-IAM`](https://github.com/KD-2004/ZeroTrust-IAM) | Recruiter Highlight | `57.1s` | `3.26 MB` (`1920×1080`) | `3.26 MB` ([Release `v1.0.0`](https://github.com/KD-2004/ZeroTrust-IAM/releases/tag/v1.0.0)) |
+| [`PrivilegeGuard`](https://github.com/KD-2004/PrivilegeGuard) | Full PAM Walkthrough | `4m 14s` (`254.2s`) | `8.32 MB` (`1280×720`) | `12.68 MB` ([Release `v1.0.0`](https://github.com/KD-2004/PrivilegeGuard/releases/tag/v1.0.0)) |
+| [`PrivilegeGuard`](https://github.com/KD-2004/PrivilegeGuard) | Recruiter Highlight | `54.0s` | `2.90 MB` (`1920×1080`) | `2.90 MB` ([Release `v1.0.0`](https://github.com/KD-2004/PrivilegeGuard/releases/tag/v1.0.0)) |
 
 </details>
 
