@@ -1,6 +1,6 @@
 {
   "report_type": "mfa-enrollment",
-  "total": 12,
+  "total": 22,
   "enrolled": 5,
   "passkey_registered": 0,
   "rows": [
@@ -82,8 +82,78 @@
       "passkey_registered": false
     },
     {
+      "username": "rohan.kapoor192",
+      "department": "Finance",
+      "active": true,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
       "username": "mehak.bhatia921",
       "department": "Finance",
+      "active": false,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "rohan.kapoor568",
+      "department": "Finance",
+      "active": false,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "rohan.kapoor399",
+      "department": "Finance",
+      "active": false,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "rohan.kapoor349",
+      "department": "Finance",
+      "active": false,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "ananya.desai329",
+      "department": "IT",
+      "active": false,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "rohan.kapoor596",
+      "department": "Finance",
+      "active": true,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "ananya.desai161",
+      "department": "IT",
+      "active": true,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "ananya.desai430",
+      "department": "IT",
+      "active": false,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "ananya.desai414",
+      "department": "IT",
+      "active": false,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "ananya.desai828",
+      "department": "IT",
       "active": false,
       "mfa_enrolled": false,
       "passkey_registered": false

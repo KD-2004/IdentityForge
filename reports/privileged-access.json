@@ -1,7 +1,33 @@
 {
   "report_type": "privileged-access",
-  "generated_at": "2026-12-09T12:24:50.135746+00:00",
+  "generated_at": "2026-12-09T16:50:37.587332+00:00",
   "requests": [
+    {
+      "request_id": "0514b0be-9e24-4801-917a-35697987d5ab",
+      "employee_id": "EMP-0006",
+      "username": "rahul.sharma",
+      "asset_id": "linux-app-01",
+      "justification": "Emergency NGINX configuration validation on app host",
+      "duration_minutes": 30,
+      "status": "pending",
+      "manager_approved": false,
+      "owner_approved": false,
+      "is_break_glass": false,
+      "expires_at": null
+    },
+    {
+      "request_id": "6247ebb3-2ba3-44f4-acaf-7b5376f9dc30",
+      "employee_id": "EMP-0006",
+      "username": "rahul.sharma",
+      "asset_id": "linux-app-01",
+      "justification": "Emergency NGINX configuration validation on app host",
+      "duration_minutes": 30,
+      "status": "approved",
+      "manager_approved": true,
+      "owner_approved": true,
+      "is_break_glass": false,
+      "expires_at": "2026-12-09T17:11:51.411290+00:00"
+    },
     {
       "request_id": "596ecb7f-9693-4ff4-acff-8001014a2ef8",
       "employee_id": "EMP-9365",
@@ -277,6 +303,83 @@
     }
   ],
   "leases": [
+    {
+      "lease_id": "database/creds/finance-readonly/Yc4colcsgKi5w19jc8MstKOW",
+      "employee_id": "EMP-0006",
+      "target_database": "postgres-finance",
+      "role_name": "finance-readonly",
+      "issued_username": "v-token-finance--8KE3JCM3HXRUKL0fnT8q-1796834638",
+      "status": "revoked",
+      "issued_at": "2026-12-09T16:43:58.483412+00:00",
+      "expires_at": "2026-12-09T17:13:58.481234+00:00",
+      "revoked_at": "2026-12-09T16:44:02.538834+00:00"
+    },
+    {
+      "lease_id": "database/creds/finance-readonly/2drTYIJNVg8QdM6i21bOWJpG",
+      "employee_id": "EMP-0006",
+      "target_database": "postgres-finance",
+      "role_name": "finance-readonly",
+      "issued_username": "v-token-finance--7PnAnWQo3cqpL3K4KpTs-1796832534",
+      "status": "revoked",
+      "issued_at": "2026-12-09T16:08:54.964789+00:00",
+      "expires_at": "2026-12-09T16:23:54.963091+00:00",
+      "revoked_at": "2026-12-09T16:08:58.848232+00:00"
+    },
+    {
+      "lease_id": "database/creds/finance-readonly/XCobQLdid7rWAOL8rSnAHGfc",
+      "employee_id": "EMP-0006",
+      "target_database": "postgres-finance",
+      "role_name": "finance-readonly",
+      "issued_username": "v-token-finance--n2yv1oCgdbxRLWEyBuE7-1796831984",
+      "status": "revoked",
+      "issued_at": "2026-12-09T15:59:45.069187+00:00",
+      "expires_at": "2026-12-09T16:14:45.066931+00:00",
+      "revoked_at": "2026-12-09T15:59:48.795083+00:00"
+    },
+    {
+      "lease_id": "database/creds/finance-readonly/nIahVHz7GYyv0xAOCXZhoIGP",
+      "employee_id": "EMP-0006",
+      "target_database": "postgres-finance",
+      "role_name": "finance-readonly",
+      "issued_username": "v-token-finance--KFl6M34LKcKqofhxBuyT-1796831331",
+      "status": "revoked",
+      "issued_at": "2026-12-09T15:48:51.467550+00:00",
+      "expires_at": "2026-12-09T16:03:51.466975+00:00",
+      "revoked_at": "2026-12-09T15:48:54.936906+00:00"
+    },
+    {
+      "lease_id": "database/creds/finance-readonly/RD4CgJJKk1Baz4VkdfPCUkkI",
+      "employee_id": "EMP-0006",
+      "target_database": "postgres-finance",
+      "role_name": "finance-readonly",
+      "issued_username": "v-token-finance--nDTHOEkP7MOYgMEbGqoj-1796830811",
+      "status": "revoked",
+      "issued_at": "2026-12-09T15:40:11.535702+00:00",
+      "expires_at": "2026-12-09T16:10:11.534018+00:00",
+      "revoked_at": "2026-12-09T15:40:16.305824+00:00"
+    },
+    {
+      "lease_id": "database/creds/finance-readonly/aacZe9hHIWVfoobDAgRUwMsP",
+      "employee_id": "EMP-0006",
+      "target_database": "postgres-finance",
+      "role_name": "finance-readonly",
+      "issued_username": "v-token-finance--HHQNjCwC5TrlR55Mlqo2-1796829473",
+      "status": "revoked",
+      "issued_at": "2026-12-09T15:17:53.373705+00:00",
+      "expires_at": "2026-12-09T15:32:53.371951+00:00",
+      "revoked_at": "2026-12-09T15:17:56.756809+00:00"
+    },
+    {
+      "lease_id": "database/creds/finance-readonly/VkEp1nV10c86dHJNNUwN3aX3",
+      "employee_id": "EMP-0006",
+      "target_database": "postgres-finance",
+      "role_name": "finance-readonly",
+      "issued_username": "v-token-finance--H0Gr1XooFZarylZLsaaX-1796828844",
+      "status": "revoked",
+      "issued_at": "2026-12-09T15:07:24.991758+00:00",
+      "expires_at": "2026-12-09T15:22:24.978794+00:00",
+      "revoked_at": "2026-12-09T15:07:29.147468+00:00"
+    },
     {
       "lease_id": "database/creds/finance-readonly/Ups4OHrcNfk2Jofh9dAFinAG",
       "employee_id": "EMP-9365",

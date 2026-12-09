@@ -62,6 +62,9 @@
   <img src="./docs/assets/thumbnails/identity360-preview.gif" alt="Identity360 Preview" width="68%" />
 </p>
 
+- **Full IGA Walkthrough MP4 (`identity360-iga-demo.mp4` — `4m 09s`, `13.57 MB`, narrated `1920×1080`):** [**Download from Release `v1.0.0`**](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4)
+- **Recruiter Highlight MP4 (`identity360-highlight.mp4` — `53.5s`, `2.60 MB`, narrated):** [**Download from Release `v1.0.0`**](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-highlight.mp4)
+
 ---
 
 ## Complete Module Matrix (`I01`–`I25`)

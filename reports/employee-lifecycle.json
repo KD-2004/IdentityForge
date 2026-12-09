@@ -1,13 +1,464 @@
 {
   "report_type": "employee-lifecycle",
-  "generated_at": "2026-12-09T12:24:49.025115+00:00",
+  "generated_at": "2026-12-09T16:50:36.847336+00:00",
   "frameworks": [
     "ISO 27001:A.5.18",
     "NIST SP 800-53:AC-2",
     "CIS Controls v8:5.3"
   ],
-  "total_events": 15,
+  "total_events": 37,
   "rows": [
+    {
+      "event_id": "e2f70ec3-e993-4137-85dc-3714b86d2b65",
+      "employee_id": "EMP-8414",
+      "event_type": "leaver",
+      "status": "completed",
+      "correlation_id": "b2a6c6e6-6544-4009-a205-68ac85004037",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_IT_DEVELOPER"
+        ],
+        "account_status": "active"
+      },
+      "after_state": {
+        "roles": [],
+        "downstream": {
+          "zerotrust_session_revoke": "HTTP 200",
+          "privilegeguard_pam_revoke": "HTTP 200"
+        },
+        "account_status": "terminated"
+      },
+      "created_at": "2026-12-09T16:35:04.008906+00:00"
+    },
+    {
+      "event_id": "62a97470-c986-4ebf-8a25-01dff268979b",
+      "employee_id": "EMP-8414",
+      "event_type": "mover",
+      "status": "completed",
+      "correlation_id": "ac4ccd97-39aa-4576-9e49-fcec23b51af0",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "department": "Finance",
+        "designation": "Accountant"
+      },
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_IT_DEVELOPER"
+        ],
+        "department": "IT",
+        "designation": "Developer"
+      },
+      "created_at": "2026-12-09T16:31:36.995565+00:00"
+    },
+    {
+      "event_id": "c4572a52-df6c-40dd-9e8e-c2273c1f538d",
+      "employee_id": "EMP-8414",
+      "event_type": "joiner",
+      "status": "completed",
+      "correlation_id": "2bcbbeff-74de-462f-9902-2b856549c0d4",
+      "before_state": null,
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "status": "active",
+        "department": "Finance"
+      },
+      "created_at": "2026-12-09T16:30:54.737732+00:00"
+    },
+    {
+      "event_id": "889a9fef-7404-46db-a97e-d1029cd5c360",
+      "employee_id": "EMP-8828",
+      "event_type": "leaver",
+      "status": "completed",
+      "correlation_id": "cc76628a-4816-4bf1-bb14-cee52c0dc200",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_IT_DEVELOPER"
+        ],
+        "account_status": "active"
+      },
+      "after_state": {
+        "roles": [],
+        "downstream": {
+          "zerotrust_session_revoke": "HTTP 200",
+          "privilegeguard_pam_revoke": "HTTP 200"
+        },
+        "account_status": "terminated"
+      },
+      "created_at": "2026-12-09T16:28:35.962035+00:00"
+    },
+    {
+      "event_id": "ca6c3eb6-6f07-44a5-a9a6-abd475e108a3",
+      "employee_id": "EMP-8828",
+      "event_type": "mover",
+      "status": "completed",
+      "correlation_id": "8bb62a70-82fa-4f8b-a7a3-839f6a8ded03",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "department": "Finance",
+        "designation": "Accountant"
+      },
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_IT_DEVELOPER"
+        ],
+        "department": "IT",
+        "designation": "Developer"
+      },
+      "created_at": "2026-12-09T16:25:10.241150+00:00"
+    },
+    {
+      "event_id": "df0faa35-22fe-425f-a8b3-d298fc493d85",
+      "employee_id": "EMP-8828",
+      "event_type": "joiner",
+      "status": "completed",
+      "correlation_id": "3eec56e5-bbdc-4f4c-b9f5-0849cbbe1439",
+      "before_state": null,
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "status": "active",
+        "department": "Finance"
+      },
+      "created_at": "2026-12-09T16:24:29.080728+00:00"
+    },
+    {
+      "event_id": "53bbb789-f1d4-4e98-bb04-381e1f704061",
+      "employee_id": "EMP-8430",
+      "event_type": "leaver",
+      "status": "completed",
+      "correlation_id": "2346cfc1-6aec-4b0f-b36d-5d684656fad9",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_IT_DEVELOPER"
+        ],
+        "account_status": "active"
+      },
+      "after_state": {
+        "roles": [],
+        "downstream": {
+          "zerotrust_session_revoke": "HTTP 200",
+          "privilegeguard_pam_revoke": "HTTP 200"
+        },
+        "account_status": "terminated"
+      },
+      "created_at": "2026-12-09T16:22:06.054991+00:00"
+    },
+    {
+      "event_id": "f9caf105-0538-4c7d-b46b-ebcd741c798f",
+      "employee_id": "EMP-8430",
+      "event_type": "mover",
+      "status": "completed",
+      "correlation_id": "13f79463-17c3-4f48-8cd8-844589168e2d",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "department": "Finance",
+        "designation": "Accountant"
+      },
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_IT_DEVELOPER"
+        ],
+        "department": "IT",
+        "designation": "Developer"
+      },
+      "created_at": "2026-12-09T16:18:29.482146+00:00"
+    },
+    {
+      "event_id": "90dcf47c-baa9-40a8-9532-46cad9ae4495",
+      "employee_id": "EMP-8430",
+      "event_type": "joiner",
+      "status": "completed",
+      "correlation_id": "4d638210-11ad-41c4-8a90-93f807c96fb8",
+      "before_state": null,
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "status": "active",
+        "department": "Finance"
+      },
+      "created_at": "2026-12-09T16:17:50.568078+00:00"
+    },
+    {
+      "event_id": "9d00625a-fd10-4ee7-b9d2-4cdbdbd9f83c",
+      "employee_id": "EMP-8161",
+      "event_type": "mover",
+      "status": "completed",
+      "correlation_id": "8cb37212-c964-4c83-a905-e242f192f93d",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "department": "Finance",
+        "designation": "Accountant"
+      },
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_IT_DEVELOPER"
+        ],
+        "department": "IT",
+        "designation": "Developer"
+      },
+      "created_at": "2026-12-09T16:14:04.745867+00:00"
+    },
+    {
+      "event_id": "71dde182-2cdd-47d0-bf8f-30abc91e0f78",
+      "employee_id": "EMP-8161",
+      "event_type": "joiner",
+      "status": "completed",
+      "correlation_id": "e4ef4b68-9d1d-4ad9-aba1-ac709654c25d",
+      "before_state": null,
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "status": "active",
+        "department": "Finance"
+      },
+      "created_at": "2026-12-09T16:13:21.391553+00:00"
+    },
+    {
+      "event_id": "70889a52-a0e0-4c17-b7cd-5c6c5aa55426",
+      "employee_id": "EMP-9349",
+      "event_type": "leaver",
+      "status": "completed",
+      "correlation_id": "82fd3808-faca-4799-9ad0-3aa8fcb9b3a5",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "account_status": "active"
+      },
+      "after_state": {
+        "roles": [],
+        "downstream": {
+          "zerotrust_session_revoke": "HTTP 200",
+          "privilegeguard_pam_revoke": "HTTP 200"
+        },
+        "account_status": "terminated"
+      },
+      "created_at": "2026-12-09T16:10:23.887337+00:00"
+    },
+    {
+      "event_id": "89fefa15-c7be-4c37-972a-be3d34661479",
+      "employee_id": "EMP-9349",
+      "event_type": "joiner",
+      "status": "completed",
+      "correlation_id": "6c16fa56-08a0-4eba-8aae-a399c9f0c89e",
+      "before_state": null,
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "status": "active",
+        "department": "Finance"
+      },
+      "created_at": "2026-12-09T16:04:37.005202+00:00"
+    },
+    {
+      "event_id": "9fecfc11-bcfd-492e-9432-af558a6fa507",
+      "employee_id": "EMP-9596",
+      "event_type": "joiner",
+      "status": "completed",
+      "correlation_id": "8cbca86e-615a-441d-b348-3dcbe3a9756b",
+      "before_state": null,
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "status": "active",
+        "department": "Finance"
+      },
+      "created_at": "2026-12-09T15:55:24.668772+00:00"
+    },
+    {
+      "event_id": "85a5268c-e07f-4168-9e8a-6bf6c56a903d",
+      "employee_id": "EMP-8329",
+      "event_type": "leaver",
+      "status": "completed",
+      "correlation_id": "0c24ec26-1676-4b2d-9443-28d2d0d2df86",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_IT_DEVELOPER"
+        ],
+        "account_status": "active"
+      },
+      "after_state": {
+        "roles": [],
+        "downstream": {
+          "zerotrust_session_revoke": "UNREACHABLE: timed out",
+          "privilegeguard_pam_revoke": "HTTP 200"
+        },
+        "account_status": "terminated"
+      },
+      "created_at": "2026-12-09T15:27:58.703537+00:00"
+    },
+    {
+      "event_id": "40963f8e-609e-469e-b85d-06840d7a94e9",
+      "employee_id": "EMP-8329",
+      "event_type": "mover",
+      "status": "completed",
+      "correlation_id": "145afd2e-eae8-4944-a87a-da3928439286",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "department": "Finance",
+        "designation": "Accountant"
+      },
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_IT_DEVELOPER"
+        ],
+        "department": "IT",
+        "designation": "Developer"
+      },
+      "created_at": "2026-12-09T15:23:46.481841+00:00"
+    },
+    {
+      "event_id": "5b2e99aa-a5a4-4607-9858-45db35d5cdbb",
+      "employee_id": "EMP-8329",
+      "event_type": "joiner",
+      "status": "completed",
+      "correlation_id": "8da6fe73-d9cf-44a2-8c57-415c5a683022",
+      "before_state": null,
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "status": "active",
+        "department": "Finance"
+      },
+      "created_at": "2026-12-09T15:23:13.843111+00:00"
+    },
+    {
+      "event_id": "84eac5e0-6331-40a1-9e68-7edb9b244137",
+      "employee_id": "EMP-9399",
+      "event_type": "leaver",
+      "status": "completed",
+      "correlation_id": "21761bf0-9ce1-4e67-b225-395a84d5838d",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "account_status": "active"
+      },
+      "after_state": {
+        "roles": [],
+        "downstream": {
+          "zerotrust_session_revoke": "HTTP 200",
+          "privilegeguard_pam_revoke": "HTTP 200"
+        },
+        "account_status": "terminated"
+      },
+      "created_at": "2026-12-09T15:19:27.590268+00:00"
+    },
+    {
+      "event_id": "f96f31e2-ad2b-474c-9727-ae2a6cb32f03",
+      "employee_id": "EMP-9399",
+      "event_type": "joiner",
+      "status": "completed",
+      "correlation_id": "98cae27d-152f-4451-b35e-323ebcec264b",
+      "before_state": null,
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "status": "active",
+        "department": "Finance"
+      },
+      "created_at": "2026-12-09T15:12:42.430624+00:00"
+    },
+    {
+      "event_id": "b8c3dba4-d0b8-497e-aca4-6d1373652bfb",
+      "employee_id": "EMP-9568",
+      "event_type": "leaver",
+      "status": "completed",
+      "correlation_id": "a220b4c7-d019-4911-8040-39bf1d22f202",
+      "before_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "account_status": "active"
+      },
+      "after_state": {
+        "roles": [],
+        "downstream": {
+          "zerotrust_session_revoke": "HTTP 200",
+          "privilegeguard_pam_revoke": "HTTP 200"
+        },
+        "account_status": "terminated"
+      },
+      "created_at": "2026-12-09T15:08:53.991566+00:00"
+    },
+    {
+      "event_id": "800c266d-9790-4bf3-a233-b7b3d47d4ede",
+      "employee_id": "EMP-9568",
+      "event_type": "joiner",
+      "status": "completed",
+      "correlation_id": "f87fde73-b931-453f-851f-30575cac2b85",
+      "before_state": null,
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "status": "active",
+        "department": "Finance"
+      },
+      "created_at": "2026-12-09T15:02:14.028825+00:00"
+    },
+    {
+      "event_id": "8e979139-afb2-47ee-8135-2239d3ace865",
+      "employee_id": "EMP-9192",
+      "event_type": "joiner",
+      "status": "completed",
+      "correlation_id": "9d565eb6-f44d-445f-93f3-96f908f8348e",
+      "before_state": null,
+      "after_state": {
+        "roles": [
+          "ROLE_EMPLOYEE_STANDARD",
+          "ROLE_FINANCE_ACCOUNTANT"
+        ],
+        "status": "active",
+        "department": "Finance"
+      },
+      "created_at": "2026-12-09T14:56:01.896553+00:00"
+    },
     {
       "event_id": "189ac31d-ffeb-4c57-850c-809d44dd415e",
       "employee_id": "EMP-9365",

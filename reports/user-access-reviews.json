@@ -1,10 +1,41 @@
 {
   "report_type": "user-access-reviews",
-  "generated_at": "2026-12-09T12:24:49.061682+00:00",
+  "generated_at": "2026-12-09T16:50:36.951686+00:00",
   "frameworks": [
     "ISO 27001:A.5.18",
     "NIST SP 800-53:AC-2(7)",
     "CIS Controls v8:6.8"
   ],
-  "rows": []
+  "rows": [
+    {
+      "campaign_id": "1eef15fa-35f7-492a-a5c3-bdbf3cec509f",
+      "name": "Quarterly Finance & Privileged Review",
+      "scope_department": "Finance",
+      "status": "open",
+      "total_items": 187,
+      "certified": 0,
+      "revoked": 0,
+      "pending": 187
+    },
+    {
+      "campaign_id": "6b2c78bb-44c9-4525-ac28-659a219c4cf5",
+      "name": "Quarterly Finance & Privileged Review",
+      "scope_department": "Finance",
+      "status": "open",
+      "total_items": 187,
+      "certified": 0,
+      "revoked": 0,
+      "pending": 187
+    },
+    {
+      "campaign_id": "caa8a384-c44b-4b76-874b-4197dea97f82",
+      "name": "Quarterly Finance & Privileged Review",
+      "scope_department": "Finance",
+      "status": "open",
+      "total_items": 187,
+      "certified": 0,
+      "revoked": 0,
+      "pending": 187
+    }
+  ]
 }

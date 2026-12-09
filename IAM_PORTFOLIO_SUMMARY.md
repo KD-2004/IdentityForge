@@ -12,12 +12,12 @@
 
 ## Project Repositories & Demonstration Videos
 
-| Project | Repository URL | Demo Video (Release Asset) | Focus Area |
+| Project | Repository URL | Narrated Demo & Highlight Videos (`v1.0.0` Releases) | Focus Area |
 | --- | --- | --- | --- |
-| **IdentityForge (Master)** | https://github.com/KD-2004/IdentityForge | `v1.0.0` Release: `identityforge-enterprise-demo.mp4` | Full IGA + Federation + PAM + SIEM Integration |
-| **Identity360** | https://github.com/KD-2004/Identity360 | `v1.0.0` Release: `identity360-iga-demo.mp4` | IGA, JML, RBAC, SoD, Access Certification, ITSM |
-| **ZeroTrust IAM** | https://github.com/KD-2004/ZeroTrust-IAM | `v1.0.0` Release: `zerotrust-iam-demo.mp4` | SSO, MFA, WebAuthn, SAML 2.0, OIDC, PKCE, OPA, SCIM |
-| **PrivilegeGuard** | https://github.com/KD-2004/PrivilegeGuard | `v1.0.0` Release: `privilegeguard-pam-demo.mp4` | PAM, JIT, Dynamic Secrets, SSH Recording, SIEM |
+| **IdentityForge (Master)** | https://github.com/KD-2004/IdentityForge | [`identityforge-enterprise-demo.mp4`](https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-enterprise-demo.mp4) (`6m 28s`) · [`identityforge-highlight.mp4`](https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-highlight.mp4) (`61s`) | Full IGA + Federation + PAM + SIEM Integration |
+| **Identity360** | https://github.com/KD-2004/Identity360 | [`identity360-iga-demo.mp4`](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4) (`4m 09s`) · [`identity360-highlight.mp4`](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-highlight.mp4) (`53.5s`) | IGA, JML, RBAC, SoD, Access Certification, ITSM |
+| **ZeroTrust IAM** | https://github.com/KD-2004/ZeroTrust-IAM | [`zerotrust-iam-demo.mp4`](https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-demo.mp4) (`4m 13s`) · [`zerotrust-iam-highlight.mp4`](https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-highlight.mp4) (`57.1s`) | SSO, MFA, WebAuthn, SAML 2.0, OIDC, PKCE, OPA, SCIM |
+| **PrivilegeGuard** | https://github.com/KD-2004/PrivilegeGuard | [`privilegeguard-pam-demo.mp4`](https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-pam-demo.mp4) (`4m 14s`) · [`privilegeguard-highlight.mp4`](https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-highlight.mp4) (`54s`) | PAM, JIT, Dynamic Secrets, SSH Recording, SIEM |
 
 ---
 

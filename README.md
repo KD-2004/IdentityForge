@@ -85,7 +85,8 @@
   <img src="./docs/assets/thumbnails/identityforge-preview.gif" alt="IdentityForge Live Walkthrough Preview" width="70%" />
 </p>
 
-- **Full Enterprise Walkthrough MP4 (`identityforge-enterprise-demo.mp4`):** Available under [**GitHub Release `v1.0.0`**](https://github.com/KD-2004/IdentityForge/releases/tag/v1.0.0) (compressed local H.264 recording of the live applications).
+- **Full Enterprise Walkthrough MP4 (`identityforge-enterprise-demo.mp4` — `6m 28s`, `17.92 MB`, narrated `1920×1080`):** Download from [**GitHub Release `v1.0.0`**](https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-enterprise-demo.mp4) (live containerized 15-scene workflow with English voiceover & synchronized explanatory captions).
+- **Recruiter Highlight MP4 (`identityforge-highlight.mp4` — `61s`, `2.74 MB`, narrated):** Download from [**GitHub Release `v1.0.0`**](https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-highlight.mp4).
 
 ---
 
