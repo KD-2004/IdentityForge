@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IdentityForgeAuditEvent",
+  "type": "object",
+  "required": ["event_id", "service", "correlation_id", "actor", "action", "target", "outcome", "occurred_at"],
+  "properties": {
+    "event_id": { "type": "string" },
+    "service": { "type": "string", "enum": ["identity360", "zerotrust-iam", "privilegeguard", "master"] },
+    "correlation_id": { "type": "string" },
+    "actor": { "type": "string" },
+    "action": { "type": "string" },
+    "target": { "type": "string" },
+    "outcome": { "type": "string", "enum": ["success", "denied", "failed", "warning"] },
+    "metadata": { "type": "object" },
+    "occurred_at": { "type": "string", "format": "date-time" }
+  }
+}

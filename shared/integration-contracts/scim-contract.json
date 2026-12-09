@@ -1,0 +1,20 @@
+{
+  "protocol": "SCIM 2.0 (RFC 7643 / RFC 7644)",
+  "provider": "Keycloak 26.8.2 Native SCIM API",
+  "base_path": "/realms/nexora/scim/v2",
+  "endpoints": {
+    "users": "/realms/nexora/scim/v2/Users",
+    "groups": "/realms/nexora/scim/v2/Groups",
+    "schemas": "/realms/nexora/scim/v2/Schemas",
+    "service_provider_config": "/realms/nexora/scim/v2/ServiceProviderConfig"
+  },
+  "schemas": [
+    "urn:ietf:params:scim:schemas:core:2.0:User",
+    "urn:ietf:params:scim:schemas:extension:enterprise:2.0:User",
+    "urn:ietf:params:scim:schemas:core:2.0:Group"
+  ],
+  "deactivation_patch": {
+    "schemas": ["urn:ietf:params:scim:api:messages:2.0:PatchOp"],
+    "Operations": [{ "op": "replace", "path": "active", "value": false }]
+  }
+}

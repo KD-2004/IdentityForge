@@ -1,0 +1,89 @@
+dn: CN=Nexora-All-Employees,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: Nexora-All-Employees
+sAMAccountName: Nexora-All-Employees
+
+dn: CN=Nexora-Contractors,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: Nexora-Contractors
+sAMAccountName: Nexora-Contractors
+
+dn: CN=IT-Developers,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: IT-Developers
+sAMAccountName: IT-Developers
+
+dn: CN=IT-SysAdmins,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: IT-SysAdmins
+sAMAccountName: IT-SysAdmins
+
+dn: CN=Finance-Accountants,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: Finance-Accountants
+sAMAccountName: Finance-Accountants
+
+dn: CN=Finance-Payment-Creators,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: Finance-Payment-Creators
+sAMAccountName: Finance-Payment-Creators
+
+dn: CN=Finance-Payment-Approvers,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: Finance-Payment-Approvers
+sAMAccountName: Finance-Payment-Approvers
+
+dn: CN=Finance-DB-JIT,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: Finance-DB-JIT
+sAMAccountName: Finance-DB-JIT
+
+dn: CN=HR-Executives,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: HR-Executives
+sAMAccountName: HR-Executives
+
+dn: CN=HR-Managers,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: HR-Managers
+sAMAccountName: HR-Managers
+
+dn: CN=Sales-Executives,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: Sales-Executives
+sAMAccountName: Sales-Executives
+
+dn: CN=Sales-Managers,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: Sales-Managers
+sAMAccountName: Sales-Managers
+
+dn: CN=Ops-Operators,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: Ops-Operators
+sAMAccountName: Ops-Operators
+
+dn: CN=Ops-Managers,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: Ops-Managers
+sAMAccountName: Ops-Managers
+
+dn: CN=PAM-JIT-Eligible,OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: group
+cn: PAM-JIT-Eligible
+sAMAccountName: PAM-JIT-Eligible

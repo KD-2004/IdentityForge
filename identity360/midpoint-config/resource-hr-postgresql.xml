@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+          xmlns:icfc="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/connector-schema-3"
+          xmlns:icfs="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/resource-schema-3"
+          xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3"
+          oid="ef2bc95b-76e0-48e2-a6d6-3d4f02d3e102">
+    <name>Nexora HR PostgreSQL Authoritative Source</name>
+    <description>Inbound HR database feeding Joiner, Mover, and Leaver lifecycle events</description>
+    <connectorRef type="ConnectorType">
+        <filter>
+            <q:equal xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3">
+                <q:path>connectorType</q:path>
+                <q:value>org.identityconnectors.databasetable.DatabaseTableConnector</q:value>
+            </q:equal>
+        </filter>
+    </connectorRef>
+    <connectorConfiguration>
+        <icfc:configurationProperties xmlns:icscdbtable="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/bundle/com.evolveum.polygon.connector-databasetable/org.identityconnectors.databasetable.DatabaseTableConnector"
+                                      xmlns:t="http://prism.evolveum.com/xml/ns/public/types-3">
+            <icscdbtable:host>postgres</icscdbtable:host>
+            <icscdbtable:port>5432</icscdbtable:port>
+            <icscdbtable:database>identityforge</icscdbtable:database>
+            <icscdbtable:user>identityforge</icscdbtable:user>
+            <icscdbtable:password>
+                <t:clearValue>NexoraPostgres2026!</t:clearValue>
+            </icscdbtable:password>
+            <icscdbtable:table>employees</icscdbtable:table>
+            <icscdbtable:keyColumn>employee_id</icscdbtable:keyColumn>
+            <icscdbtable:jdbcDriver>org.postgresql.Driver</icscdbtable:jdbcDriver>
+            <icscdbtable:jdbcUrlTemplate>jdbc:postgresql://%h:%p/%d</icscdbtable:jdbcUrlTemplate>
+            <icscdbtable:enableEmptyString>false</icscdbtable:enableEmptyString>
+            <icscdbtable:rethrowAllSQLExceptions>true</icscdbtable:rethrowAllSQLExceptions>
+        </icfc:configurationProperties>
+    </connectorConfiguration>
+    <schemaHandling>
+        <objectType>
+            <kind>account</kind>
+            <default>true</default>
+            <objectClass>ri:AccountObjectClass</objectClass>
+            <attribute>
+                <ref>icfs:uid</ref>
+                <inbound><target><path>employeeNumber</path></target></inbound>
+            </attribute>
+            <attribute>
+                <ref>ri:username</ref>
+                <inbound><target><path>name</path></target></inbound>
+            </attribute>
+            <attribute>
+                <ref>ri:employment_type</ref>
+                <inbound><target><path>subtype</path></target></inbound>
+            </attribute>
+            <attribute>
+                <ref>ri:name</ref>
+                <inbound><target><path>fullName</path></target></inbound>
+            </attribute>
+            <attribute>
+                <ref>ri:first_name</ref>
+                <inbound><target><path>givenName</path></target></inbound>
+            </attribute>
+            <attribute>
+                <ref>ri:last_name</ref>
+                <inbound><target><path>familyName</path></target></inbound>
+            </attribute>
+            <attribute>
+                <ref>ri:email</ref>
+                <inbound><target><path>emailAddress</path></target></inbound>
+            </attribute>
+            <attribute>
+                <ref>ri:department</ref>
+                <inbound><target><path>organizationalUnit</path></target></inbound>
+            </attribute>
+            <attribute>
+                <ref>ri:designation</ref>
+                <inbound><target><path>title</path></target></inbound>
+            </attribute>
+            <attribute>
+                <ref>ri:account_status</ref>
+                <inbound>
+                    <expression>
+                        <script>
+                            <code>
+                                import com.evolveum.midpoint.xml.ns._public.common.common_3.ActivationStatusType
+                                return (input == 'terminated') ? ActivationStatusType.DISABLED : ActivationStatusType.ENABLED
+                            </code>
+                        </script>
+                    </expression>
+                    <target><path>activation/administrativeStatus</path></target>
+                </inbound>
+            </attribute>
+        </objectType>
+    </schemaHandling>
+    <synchronization>
+        <objectSynchronization>
+            <objectClass>ri:AccountObjectClass</objectClass>
+            <kind>account</kind>
+            <intent>default</intent>
+            <focusType>UserType</focusType>
+            <enabled>true</enabled>
+            <correlation>
+                <q:equal xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3"
+                         xmlns:icfs="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/resource-schema-3">
+                    <q:path>employeeNumber</q:path>
+                    <expression>
+                        <path>$shadow/attributes/icfs:uid</path>
+                    </expression>
+                </q:equal>
+            </correlation>
+            <reaction>
+                <situation>linked</situation>
+                <synchronize>true</synchronize>
+            </reaction>
+            <reaction>
+                <situation>unmatched</situation>
+                <objectTemplateRef oid="20000000-0000-0000-0000-000000000099" type="ObjectTemplateType"/>
+                <action>
+                    <handlerUri>http://midpoint.evolveum.com/xml/ns/public/model/action-3#addFocus</handlerUri>
+                </action>
+            </reaction>
+        </objectSynchronization>
+    </synchronization>
+</resource>

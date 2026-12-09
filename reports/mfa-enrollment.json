@@ -1,0 +1,92 @@
+{
+  "report_type": "mfa-enrollment",
+  "total": 12,
+  "enrolled": 5,
+  "passkey_registered": 0,
+  "rows": [
+    {
+      "username": "priya.nair",
+      "department": "Finance",
+      "active": true,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "arjun.mehta",
+      "department": "IT",
+      "active": true,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "sanjay.verma",
+      "department": "Sales",
+      "active": false,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "mehak.bhatia616",
+      "department": "IT",
+      "active": true,
+      "mfa_enrolled": true,
+      "passkey_registered": false
+    },
+    {
+      "username": "rahul.sharma",
+      "department": "Finance",
+      "active": true,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "mehak.bhatia694",
+      "department": "Finance",
+      "active": false,
+      "mfa_enrolled": true,
+      "passkey_registered": false
+    },
+    {
+      "username": "mehak.bhatia818",
+      "department": "Finance",
+      "active": false,
+      "mfa_enrolled": true,
+      "passkey_registered": false
+    },
+    {
+      "username": "mehak.bhatia924",
+      "department": "Finance",
+      "active": false,
+      "mfa_enrolled": true,
+      "passkey_registered": false
+    },
+    {
+      "username": "mehak.bhatia365",
+      "department": "Finance",
+      "active": false,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "mehak.bhatia209",
+      "department": "Finance",
+      "active": false,
+      "mfa_enrolled": true,
+      "passkey_registered": false
+    },
+    {
+      "username": "mehak.bhatia570",
+      "department": "Finance",
+      "active": false,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    },
+    {
+      "username": "mehak.bhatia921",
+      "department": "Finance",
+      "active": false,
+      "mfa_enrolled": false,
+      "passkey_registered": false
+    }
+  ]
+}

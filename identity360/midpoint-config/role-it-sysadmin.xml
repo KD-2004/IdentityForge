@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+      oid="10000000-0000-0000-0000-000000000202">
+    <name>ROLE_IT_SYSADMIN</name>
+    <displayName>IT System Administrator (Privileged)</displayName>
+    <description>Privileged infrastructure role requiring manager + security owner approval (POL-007).</description>
+    <requestable>true</requestable>
+    <riskLevel>critical</riskLevel>
+    <assignment>
+        <policyRule>
+            <name>POL-007 Privileged Role Dual Approval</name>
+            <policyConstraints>
+                <assignment/>
+            </policyConstraints>
+            <policyActions>
+                <approval>
+                    <approvalSchema>
+                        <stage>
+                            <name>Manager Approval</name>
+                            <approverRef oid="00000000-0000-0000-0000-000000000002" type="UserType"/>
+                        </stage>
+                    </approvalSchema>
+                </approval>
+            </policyActions>
+        </policyRule>
+    </assignment>
+</role>

@@ -1,0 +1,25 @@
+$ORIGIN nexora.test.
+$TTL 300
+@       IN SOA  ns1.nexora.test. hostmaster.nexora.test. (
+                2026120901 ; serial
+                3600       ; refresh
+                900        ; retry
+                604800     ; expire
+                300 )      ; minimum
+        IN NS   ns1.nexora.test.
+ns1     IN A    172.28.0.10
+
+; Core IdentityForge reverse-proxied virtual hosts (NGINX gateway 172.28.0.20)
+identityforge IN A 172.28.0.20
+iga           IN A 172.28.0.20
+sso           IN A 172.28.0.20
+portal        IN A 172.28.0.20
+helpdesk      IN A 172.28.0.20
+files         IN A 172.28.0.20
+analytics     IN A 172.28.0.20
+pam           IN A 172.28.0.20
+vault         IN A 172.28.0.20
+security      IN A 172.28.0.20
+
+; Directory controller
+dc01.corp     IN A 172.28.0.11

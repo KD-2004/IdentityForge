@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<accessCertificationDefinition xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+                               oid="40000000-0000-0000-0000-000000000001">
+    <name>Nexora Quarterly Sensitive &amp; Privileged Access Review (POL-008)</name>
+    <description>Periodic certification of Finance Payment, HR Manager, and Privileged IT role assignments.</description>
+    <handlerUri>http://midpoint.evolveum.com/xml/ns/public/certification/handlers-3#direct-assignment</handlerUri>
+    <scopeDefinition xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                     xsi:type="AccessCertificationAssignmentReviewScopeType">
+        <objectType>UserType</objectType>
+        <includeAssignments>true</includeAssignments>
+        <includeInducements>false</includeInducements>
+        <includeResources>false</includeResources>
+        <includeRoles>true</includeRoles>
+    </scopeDefinition>
+    <ownerRef oid="00000000-0000-0000-0000-000000000002" type="UserType"/>
+    <stageDefinition>
+        <number>1</number>
+        <name>Department Manager &amp; Role Owner Review</name>
+        <duration>P14D</duration>
+        <reviewerSpecification>
+            <useTargetOwner>true</useTargetOwner>
+            <defaultReviewerRef oid="00000000-0000-0000-0000-000000000002" type="UserType"/>
+        </reviewerSpecification>
+    </stageDefinition>
+    <remediationDefinition>
+        <style>automated</style>
+    </remediationDefinition>
+</accessCertificationDefinition>

@@ -1,0 +1,10 @@
+{
+  "report_type": "user-access-reviews",
+  "generated_at": "2026-12-09T12:24:49.061682+00:00",
+  "frameworks": [
+    "ISO 27001:A.5.18",
+    "NIST SP 800-53:AC-2(7)",
+    "CIS Controls v8:6.8"
+  ],
+  "rows": []
+}

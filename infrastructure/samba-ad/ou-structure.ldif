@@ -1,0 +1,44 @@
+dn: OU=Employees,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: organizationalUnit
+ou: Employees
+
+dn: OU=IT,OU=Employees,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: organizationalUnit
+ou: IT
+
+dn: OU=Finance,OU=Employees,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: organizationalUnit
+ou: Finance
+
+dn: OU=HR,OU=Employees,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: organizationalUnit
+ou: HR
+
+dn: OU=Sales,OU=Employees,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: organizationalUnit
+ou: Sales
+
+dn: OU=Operations,OU=Employees,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: organizationalUnit
+ou: Operations
+
+dn: OU=Disabled,OU=Employees,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: organizationalUnit
+ou: Disabled
+
+dn: OU=Groups,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: organizationalUnit
+ou: Groups
+
+dn: OU=ServiceAccounts,DC=corp,DC=nexora,DC=test
+objectClass: top
+objectClass: organizationalUnit
+ou: ServiceAccounts

@@ -1,0 +1,631 @@
+name: identityforge
+
+networks:
+  identityforge_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/16
+
+volumes:
+  pg_data:
+  pg_finance_data:
+  pg_hr_data:
+  mariadb_data:
+  redis_data:
+  samba_data:
+  samba_etc:
+  midpoint_home:
+  glpi_data:
+  nextcloud_data:
+  grafana_data:
+  openbao_data:
+  openbao_logs:
+  jumpserver_data:
+  jumpserver_pgdata:
+  wazuh_indexer_data:
+  wazuh_manager_etc:
+  wazuh_manager_logs:
+  wazuh_manager_queue:
+
+services:
+  # ============================================================================
+  # CORE INFRASTRUCTURE PROFILE
+  # ============================================================================
+  postgres:
+    image: postgres:16-alpine@sha256:a0aa83bb6b608d6d3471e79745b6be0fd25f09d1ae6a2ad87bb4b0074816ffbf
+    container_name: if-postgres
+    profiles: ["core", "identity360", "zerotrust", "privilegeguard", "full"]
+    restart: unless-stopped
+    mem_limit: 512m
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-identityforge}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-NexoraPostgres2026!}
+      POSTGRES_DB: ${POSTGRES_DB:-identityforge}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ../../shared/database/init/01-schemas.sql:/docker-entrypoint-initdb.d/01-schemas.sql:ro
+      - ../../shared/database/init/02-seed-roles-policies.sql:/docker-entrypoint-initdb.d/02-seed-roles-policies.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-identityforge} -d ${POSTGRES_DB:-identityforge}"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+    networks:
+      identityforge_net:
+        ipv4_address: 172.28.0.12
+
+  mariadb:
+    image: mariadb:10.11@sha256:aed943ea1f5904cc600bc1459fb25fe09b1a4cf76b6c1ef9a65af57a8b9f1738
+    container_name: if-mariadb
+    profiles: ["core", "identity360", "privilegeguard", "full"]
+    restart: unless-stopped
+    mem_limit: 512m
+    environment:
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD:-NexoraMariaRoot2026!}
+      MARIADB_DATABASE: ${GLPI_DB_NAME:-glpi}
+      MARIADB_USER: ${GLPI_DB_USER:-glpi}
+      MARIADB_PASSWORD: ${GLPI_DB_PASSWORD:-NexoraGlpiDb2026!}
+    ports:
+      - "127.0.0.1:3306:3306"
+    volumes:
+      - mariadb_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+    networks:
+      - identityforge_net
+
+  redis:
+    image: redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    container_name: if-redis
+    profiles: ["core", "zerotrust", "privilegeguard", "full"]
+    restart: unless-stopped
+    mem_limit: 192m
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - identityforge_net
+
+  mailpit:
+    image: axllent/mailpit:v1.21@sha256:81370195cd4a0eab9604d17c2617a7525b0486f9365555253b6c5376c6350f1a
+    container_name: if-mailpit
+    profiles: ["core", "identity360", "zerotrust", "privilegeguard", "full"]
+    restart: unless-stopped
+    mem_limit: 128m
+    ports:
+      - "127.0.0.1:1025:1025"
+      - "127.0.0.1:8025:8025"
+    networks:
+      - identityforge_net
+
+  coredns:
+    image: coredns/coredns:1.12.0@sha256:40384aa1f5ea6bfdc77997d243aec73da05f27aed0c5e9d65bfa98933c519d97
+    container_name: if-coredns
+    profiles: ["core", "full"]
+    restart: unless-stopped
+    mem_limit: 128m
+    command: -conf /etc/coredns/Corefile
+    volumes:
+      - ../dns/Corefile:/etc/coredns/Corefile:ro
+      - ../dns/nexora.test.zone:/etc/coredns/nexora.test.zone:ro
+    networks:
+      identityforge_net:
+        ipv4_address: 172.28.0.10
+
+  nginx:
+    image: nginx:1.27-alpine@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+    container_name: if-nginx
+    profiles: ["core", "full"]
+    restart: unless-stopped
+    mem_limit: 128m
+    healthcheck:
+      test: ["CMD-SHELL", "nginx -t >/dev/null 2>&1 || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    ports:
+      - "127.0.0.1:80:80"
+      - "127.0.0.1:443:443"
+    volumes:
+      - ../nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ../nginx/conf.d:/etc/nginx/conf.d:ro
+      - ../certificates/out:/etc/nginx/certs:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    networks:
+      identityforge_net:
+        ipv4_address: 172.28.0.20
+
+  samba-ad:
+    build:
+      context: ../samba-ad
+    container_name: if-samba-ad
+    hostname: dc01
+    domainname: corp.nexora.test
+    profiles: ["core", "identity360", "zerotrust", "full"]
+    restart: unless-stopped
+    mem_limit: 512m
+    environment:
+      SAMBA_DOMAIN: ${NEXORA_AD_DOMAIN:-corp.nexora.test}
+      SAMBA_REALM: ${NEXORA_AD_REALM:-CORP.NEXORA.TEST}
+      SAMBA_NETBIOS: ${NEXORA_AD_NETBIOS:-CORP}
+      SAMBA_ADMIN_PASSWORD: ${SAMBA_ADMIN_PASSWORD:-NexoraSambaAdmin2026!}
+      SAMBA_BASE_DN: ${NEXORA_BASE_DN:-DC=corp,DC=nexora,DC=test}
+    ports:
+      - "127.0.0.1:1389:389"
+      - "127.0.0.1:1636:636"
+      - "127.0.0.1:1088:88"
+    volumes:
+      # Named Docker volumes reside on WSL2 ext4 so Samba xattr/NT ACLs work natively
+      - samba_data:/var/lib/samba
+      - samba_etc:/etc/samba
+    cap_add:
+      - SYS_ADMIN
+      - DAC_READ_SEARCH
+    healthcheck:
+      test: ["CMD-SHELL", "ldapsearch -x -H ldap://127.0.0.1:389 -b '' -s base namingContexts | grep -q 'DC=corp,DC=nexora,DC=test'"]
+      interval: 10s
+      timeout: 5s
+      retries: 24
+      start_period: 20s
+    networks:
+      identityforge_net:
+        ipv4_address: 172.28.0.11
+
+  # ============================================================================
+  # PROJECT 1 — IDENTITY360 (IGA + ITSM)
+  # ============================================================================
+  midpoint-init:
+    image: evolveum/midpoint:4.9.9-alpine@sha256:e43d83fa0efdb81404db48d47df5d0485abf7040e6cdf4f6d927ab4bc206655e
+    container_name: if-midpoint-init
+    user: "0:0"
+    profiles: ["identity360", "full"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      MP_INIT_CFG: /opt/midpoint/var
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        set -e
+        chown -R 1000:1000 /opt/midpoint/var
+        if [ ! -f /opt/midpoint/var/config.xml ]; then
+          /opt/midpoint/bin/midpoint.sh init-native
+          chown -R 1000:1000 /opt/midpoint/var
+        fi
+    volumes:
+      - midpoint_home:/opt/midpoint/var
+    networks:
+      - identityforge_net
+
+  midpoint:
+    image: evolveum/midpoint:4.9.9-alpine@sha256:e43d83fa0efdb81404db48d47df5d0485abf7040e6cdf4f6d927ab4bc206655e
+    container_name: if-midpoint
+    profiles: ["identity360", "full"]
+    restart: unless-stopped
+    mem_limit: 2560m
+    depends_on:
+      postgres:
+        condition: service_healthy
+      midpoint-init:
+        condition: service_completed_successfully
+    environment:
+      MP_SET_midpoint_repository_type: native
+      MP_SET_midpoint_repository_jdbcUsername: ${POSTGRES_USER:-identityforge}
+      MP_SET_midpoint_repository_jdbcPassword: ${POSTGRES_PASSWORD:-NexoraPostgres2026!}
+      MP_SET_midpoint_repository_jdbcUrl: jdbc:postgresql://postgres:5432/midpoint
+      MP_SET_midpoint_repository_hibernateHbm2ddl: none
+      MP_SET_midpoint_repository_missingSchemaAction: create
+      MP_SET_midpoint_repository_upgradeableSchemaAction: stop
+      MP_MEM_MAX: 1792m
+      MP_MEM_INIT: 512m
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - midpoint_home:/opt/midpoint/var
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/healthcheck.sh"]
+      interval: 15s
+      timeout: 10s
+      retries: 20
+      start_period: 90s
+    networks:
+      - identityforge_net
+
+  glpi:
+    image: glpi/glpi:11.0.14@sha256:0a9ed79170c5d37249f8eb972cc59fa2ca436524571a7b9bc99829a85429cfda
+    container_name: if-glpi
+    profiles: ["identity360", "privilegeguard", "full"]
+    restart: unless-stopped
+    mem_limit: 768m
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    environment:
+      GLPI_INSTALL_MODE: DOCKER
+      GLPI_SKIP_AUTOINSTALL: "false"
+      GLPI_DB_HOST: mariadb
+      GLPI_DB_PORT: "3306"
+      GLPI_DB_NAME: ${GLPI_DB_NAME:-glpi}
+      GLPI_DB_USER: ${GLPI_DB_USER:-glpi}
+      GLPI_DB_PASSWORD: ${GLPI_DB_PASSWORD:-NexoraGlpiDb2026!}
+    ports:
+      - "127.0.0.1:8082:80"
+    volumes:
+      - glpi_data:/var/glpi
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://127.0.0.1/ >/dev/null || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 15
+      start_period: 60s
+    networks:
+      - identityforge_net
+
+  # ============================================================================
+  # PROJECT 2 — ZEROTRUST IAM (SSO + FEDERATION + ABAC + APPS)
+  # ============================================================================
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.8.2@sha256:b12c63c23040beff917078db3d32acfefae21383dc96362cd4b47dd7a9e3ec43
+    container_name: if-keycloak
+    profiles: ["zerotrust", "full"]
+    restart: unless-stopped
+    mem_limit: 1280m
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: ["start-dev", "--import-realm"]
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: ${KEYCLOAK_ADMIN:-admin}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KEYCLOAK_ADMIN_PASSWORD:-NexoraKeycloak2026!}
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://postgres:5432/keycloak
+      KC_DB_USERNAME: ${POSTGRES_USER:-identityforge}
+      KC_DB_PASSWORD: ${POSTGRES_PASSWORD:-NexoraPostgres2026!}
+      KC_HOSTNAME_STRICT: "false"
+      KC_HTTP_ENABLED: "true"
+      KC_HEALTH_ENABLED: "true"
+    ports:
+      - "127.0.0.1:8081:8080"
+    volumes:
+      - ../../zerotrust-iam/keycloak-config/nexora-realm.json:/opt/keycloak/data/import/nexora-realm.json:ro
+    healthcheck:
+      test: ["CMD-SHELL", "exec 3<>/dev/tcp/127.0.0.1/9000 || exec 3<>/dev/tcp/127.0.0.1/8080"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 25s
+    networks:
+      - identityforge_net
+
+  opa:
+    image: openpolicyagent/opa:1.23.0-static@sha256:5eda3af02ff7b2c5f12bbf893a5bdebfde3adb8d6338e7fcf1f37d90b819e88d
+    container_name: if-opa
+    profiles: ["zerotrust", "full"]
+    restart: unless-stopped
+    mem_limit: 192m
+    command: ["run", "--server", "--addr", ":8181", "/policies"]
+    ports:
+      - "127.0.0.1:8181:8181"
+    volumes:
+      - ../../zerotrust-iam/policies:/policies:ro
+    networks:
+      - identityforge_net
+
+  grafana:
+    image: grafana/grafana-oss:11.4.0@sha256:d8ea37798ccc41061a62ab080f2676dda6bf7815558499f901bdb0f533a456fb
+    container_name: if-grafana
+    profiles: ["zerotrust", "privilegeguard", "full"]
+    restart: unless-stopped
+    mem_limit: 384m
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://127.0.0.1:3000/api/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-NexoraGrafana2026!}
+      GF_SERVER_ROOT_URL: http://localhost:3030
+      GF_AUTH_GENERIC_OAUTH_ENABLED: "true"
+      GF_AUTH_GENERIC_OAUTH_NAME: "Keycloak SSO"
+      GF_AUTH_GENERIC_OAUTH_ALLOW_SIGN_UP: "true"
+      GF_AUTH_GENERIC_OAUTH_CLIENT_ID: grafana-oss
+      GF_AUTH_GENERIC_OAUTH_CLIENT_SECRET: NexoraGrafanaOidcSecret2026!
+      GF_AUTH_GENERIC_OAUTH_SCOPES: "openid profile email roles"
+      GF_AUTH_GENERIC_OAUTH_AUTH_URL: http://localhost:8081/realms/nexora/protocol/openid-connect/auth
+      GF_AUTH_GENERIC_OAUTH_TOKEN_URL: http://keycloak:8080/realms/nexora/protocol/openid-connect/token
+      GF_AUTH_GENERIC_OAUTH_API_URL: http://keycloak:8080/realms/nexora/protocol/openid-connect/userinfo
+      GF_AUTH_GENERIC_OAUTH_ROLE_ATTRIBUTE_PATH: "contains(realm_access.roles[*], 'it-sysadmin') && 'Admin' || contains(realm_access.roles[*], 'sales-manager') && 'Editor' || 'Viewer'"
+    ports:
+      - "127.0.0.1:3030:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ../../zerotrust-iam/integrations/grafana/datasource.yml:/etc/grafana/provisioning/datasources/datasource.yml:ro
+    networks:
+      - identityforge_net
+
+  nextcloud:
+    image: nextcloud:31.0.14-apache@sha256:07ec73cc816e58d6f45a162cd53ef886462c29271a23fc68d0124cec276e3767
+    container_name: if-nextcloud
+    profiles: ["zerotrust", "apps", "full"]
+    restart: unless-stopped
+    mem_limit: 768m
+    environment:
+      NEXTCLOUD_ADMIN_USER: ${NEXTCLOUD_ADMIN_USER:-ncadmin}
+      NEXTCLOUD_ADMIN_PASSWORD: ${NEXTCLOUD_ADMIN_PASSWORD:-NexoraNextcloud2026!}
+      NEXTCLOUD_TRUSTED_DOMAINS: "localhost 127.0.0.1 files.nexora.test nextcloud localhost:8084 127.0.0.1:8084"
+      SQLITE_DATABASE: nextcloud
+    ports:
+      - "127.0.0.1:8084:80"
+    volumes:
+      - nextcloud_data:/var/www/html
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://127.0.0.1/status.php | grep -q 'installed' || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 15
+      start_period: 45s
+    networks:
+      - identityforge_net
+
+  # ============================================================================
+  # PROJECT 3 — PRIVILEGEGUARD (PAM + SECRETS + MANAGED ASSETS + SIEM)
+  # ============================================================================
+  openbao:
+    image: quay.io/openbao/openbao:2.1.0@sha256:7de07aa6df3937d44c96c2d65c188b2d4a70546f2a764ad510301305af6a223
+    container_name: if-openbao
+    profiles: ["privilegeguard", "full"]
+    restart: unless-stopped
+    mem_limit: 384m
+    cap_add:
+      - IPC_LOCK
+    environment:
+      BAO_DEV_ROOT_TOKEN_ID: ${OPENBAO_TOKEN:-NexoraOpenBaoDevToken2026!}
+      BAO_DEV_LISTEN_ADDRESS: "0.0.0.0:8200"
+    command: ["server", "-dev", "-dev-root-token-id=${OPENBAO_TOKEN:-NexoraOpenBaoDevToken2026!}", "-dev-listen-address=0.0.0.0:8200"]
+    ports:
+      - "127.0.0.1:8200:8200"
+    volumes:
+      - openbao_data:/openbao/file
+      - openbao_logs:/openbao/logs
+      - ../../privilegeguard/openbao-config/policies:/openbao/policies:ro
+      - ../../privilegeguard/openbao-config/bootstrap-openbao.sh:/openbao/bootstrap-openbao.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "BAO_ADDR=http://127.0.0.1:8200 bao status || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+    networks:
+      - identityforge_net
+
+  postgres-finance:
+    image: postgres:16-alpine@sha256:a0aa83bb6b608d6d3471e79745b6be0fd25f09d1ae6a2ad87bb4b0074816ffbf
+    container_name: if-postgres-finance
+    profiles: ["privilegeguard", "assets", "full"]
+    restart: unless-stopped
+    mem_limit: 256m
+    environment:
+      POSTGRES_USER: ${FINANCE_DB_ADMIN_USER:-bao_admin}
+      POSTGRES_PASSWORD: ${FINANCE_DB_ADMIN_PASSWORD:-NexoraFinanceDb2026!}
+      POSTGRES_DB: ${FINANCE_DB_NAME:-finance_db}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - pg_finance_data:/var/lib/postgresql/data
+      - ../../privilegeguard/managed-assets/init-finance-db.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${FINANCE_DB_ADMIN_USER:-bao_admin} -d ${FINANCE_DB_NAME:-finance_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+    networks:
+      - identityforge_net
+
+  postgres-hr:
+    image: postgres:16-alpine@sha256:a0aa83bb6b608d6d3471e79745b6be0fd25f09d1ae6a2ad87bb4b0074816ffbf
+    container_name: if-postgres-hr
+    profiles: ["privilegeguard", "assets", "full"]
+    restart: unless-stopped
+    mem_limit: 256m
+    environment:
+      POSTGRES_USER: ${HR_DB_ADMIN_USER:-bao_admin}
+      POSTGRES_PASSWORD: ${HR_DB_ADMIN_PASSWORD:-NexoraHrDb2026!}
+      POSTGRES_DB: ${HR_DB_NAME:-hr_db}
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - pg_hr_data:/var/lib/postgresql/data
+      - ../../privilegeguard/managed-assets/init-hr-db.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${HR_DB_ADMIN_USER:-bao_admin} -d ${HR_DB_NAME:-hr_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+    networks:
+      - identityforge_net
+
+  jumpserver:
+    image: jumpserver/jms_all:v4.10.22@sha256:d667ad1b446942e00e5811d8649a1fca2d29a2219a465679cc5d5965a1e9528a
+    container_name: if-jumpserver
+    profiles: ["privilegeguard", "full"]
+    restart: unless-stopped
+    mem_limit: 4096m
+    environment:
+      SECRET_KEY: ${JUMPSERVER_SECRET_KEY:-NexoraJumpServerSecretKey_Minimum50Chars_2026_LabOnly!}
+      BOOTSTRAP_TOKEN: ${JUMPSERVER_BOOTSTRAP_TOKEN:-NexoraJumpBootstrap2026!}
+      DOMAINS: "localhost:8083,127.0.0.1:8083,pam.nexora.test"
+    ports:
+      - "127.0.0.1:8083:80"
+      - "127.0.0.1:2222:2222"
+    volumes:
+      - jumpserver_data:/opt/data
+      - jumpserver_pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://127.0.0.1/api/health/ >/dev/null || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 20
+      start_period: 90s
+    networks:
+      - identityforge_net
+
+  linux-web-01:
+    build:
+      context: ../../privilegeguard/managed-assets/linux-asset
+    container_name: if-linux-web-01
+    hostname: linux-web-01
+    profiles: ["privilegeguard", "assets", "full"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:2201:22"
+    networks:
+      - identityforge_net
+
+  linux-app-01:
+    build:
+      context: ../../privilegeguard/managed-assets/linux-asset
+    container_name: if-linux-app-01
+    hostname: linux-app-01
+    profiles: ["privilegeguard", "assets", "full"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:2202:22"
+    networks:
+      - identityforge_net
+
+  linux-db-01:
+    build:
+      context: ../../privilegeguard/managed-assets/linux-asset
+    container_name: if-linux-db-01
+    hostname: linux-db-01
+    profiles: ["privilegeguard", "assets", "full"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:2203:22"
+    networks:
+      - identityforge_net
+
+  linux-backup-01:
+    build:
+      context: ../../privilegeguard/managed-assets/linux-asset
+    container_name: if-linux-backup-01
+    hostname: linux-backup-01
+    profiles: ["privilegeguard", "assets", "full"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:2204:22"
+    networks:
+      - identityforge_net
+
+  wazuh-indexer:
+    image: wazuh/wazuh-indexer:4.10.5@sha256:f2d96a3ff62766cd25bee2446e38d547606821384c7a29a11e4a30ded5727361
+    container_name: if-wazuh-indexer
+    hostname: wazuh.indexer
+    profiles: ["monitoring", "full"]
+    restart: unless-stopped
+    mem_limit: 1536m
+    environment:
+      OPENSEARCH_JAVA_OPTS: "-Xms512m -Xmx768m"
+      INDEXER_PASSWORD: ${WAZUH_API_PASSWORD:-NexoraWazuh2026!}
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+      nofile:
+        soft: 65536
+        hard: 65536
+    ports:
+      - "127.0.0.1:9200:9200"
+    volumes:
+      - wazuh_indexer_data:/var/lib/wazuh-indexer
+      - ../../privilegeguard/wazuh-rules/indexer-opensearch.yml:/usr/share/wazuh-indexer/opensearch.yml:ro
+      - ../../privilegeguard/wazuh-rules/internal_users.yml:/usr/share/wazuh-indexer/opensearch-security/internal_users.yml:ro
+      - ../certificates/wazuh-out/wazuh.indexer.pem:/usr/share/wazuh-indexer/certs/wazuh.indexer.pem:ro
+      - ../certificates/wazuh-out/wazuh.indexer-key.pem:/usr/share/wazuh-indexer/certs/wazuh.indexer-key.pem:ro
+      - ../certificates/wazuh-out/root-ca.pem:/usr/share/wazuh-indexer/certs/root-ca.pem:ro
+      - ../certificates/wazuh-out/admin.pem:/usr/share/wazuh-indexer/certs/admin.pem:ro
+      - ../certificates/wazuh-out/admin-key.pem:/usr/share/wazuh-indexer/certs/admin-key.pem:ro
+    networks:
+      - identityforge_net
+
+  wazuh-manager:
+    image: wazuh/wazuh-manager:4.10.5@sha256:7ae6c8ca8c212ca1799fe7b0720e74c25410470db253372dba029a4baec11298
+    container_name: if-wazuh-manager
+    hostname: wazuh.manager
+    profiles: ["monitoring", "full"]
+    restart: unless-stopped
+    mem_limit: 1024m
+    depends_on:
+      - wazuh-indexer
+    environment:
+      INDEXER_URL: https://wazuh.indexer:9200
+      INDEXER_USERNAME: admin
+      INDEXER_PASSWORD: ${WAZUH_API_PASSWORD:-NexoraWazuh2026!}
+      FILEBEAT_SSL_VERIFICATION_MODE: "full"
+      SSL_CERTIFICATE_AUTHORITIES: "/etc/ssl/root-ca.pem"
+      SSL_CERTIFICATE: "/etc/ssl/filebeat.pem"
+      SSL_KEY: "/etc/ssl/filebeat-key.pem"
+      API_USERNAME: ${WAZUH_API_USER:-wazuh-wui}
+      API_PASSWORD: ${WAZUH_API_PASSWORD:-NexoraWazuh2026!}
+      PRIVILEGEGUARD_ALERT_WEBHOOK: "http://host.docker.internal:8003/api/wazuh/webhook"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "127.0.0.1:1514:1514"
+      - "127.0.0.1:1515:1515"
+      - "127.0.0.1:55000:55000"
+    volumes:
+      - wazuh_manager_etc:/var/ossec/etc
+      - wazuh_manager_logs:/var/ossec/logs
+      - wazuh_manager_queue:/var/ossec/queue
+      - ../certificates/wazuh-out/root-ca.pem:/etc/ssl/root-ca.pem:ro
+      - ../certificates/wazuh-out/wazuh.manager.pem:/etc/ssl/filebeat.pem:ro
+      - ../certificates/wazuh-out/wazuh.manager-key.pem:/etc/ssl/filebeat-key.pem:ro
+      - ../../privilegeguard/wazuh-rules:/nexora-wazuh:ro
+      - ../../privilegeguard/wazuh-rules/entrypoint-setup.sh:/entrypoint-scripts/01-nexora-setup.sh:ro
+    networks:
+      - identityforge_net
+
+  wazuh-dashboard:
+    image: wazuh/wazuh-dashboard:4.10.5@sha256:83187c254fc579cdac637a7b4f2554ef1cee7156eec8853fd773cfb259f5b455
+    container_name: if-wazuh-dashboard
+    hostname: wazuh.dashboard
+    profiles: ["monitoring", "full"]
+    restart: unless-stopped
+    mem_limit: 1024m
+    depends_on:
+      - wazuh-indexer
+      - wazuh-manager
+    environment:
+      OPENSEARCH_HOSTS: "https://wazuh.indexer:9200"
+      SERVER_SSL_ENABLED: "true"
+      WAZUH_API_URL: "https://wazuh.manager"
+      API_PORT: "55000"
+      API_USERNAME: ${WAZUH_API_USER:-wazuh-wui}
+      API_PASSWORD: ${WAZUH_API_PASSWORD:-NexoraWazuh2026!}
+      DASHBOARD_USERNAME: "kibanaserver"
+      DASHBOARD_PASSWORD: ${WAZUH_API_PASSWORD:-NexoraWazuh2026!}
+    ports:
+      - "127.0.0.1:5601:5601"
+    volumes:
+      - ../../privilegeguard/wazuh-rules/dashboard-opensearch.yml:/usr/share/wazuh-dashboard/config/opensearch_dashboards.yml:ro
+      - ../certificates/wazuh-out/wazuh.dashboard.pem:/usr/share/wazuh-dashboard/config/certs/wazuh.dashboard.pem:ro
+      - ../certificates/wazuh-out/wazuh.dashboard-key.pem:/usr/share/wazuh-dashboard/config/certs/wazuh.dashboard-key.pem:ro
+      - ../certificates/wazuh-out/root-ca.pem:/usr/share/wazuh-dashboard/config/certs/root-ca.pem:ro
+    networks:
+      - identityforge_net

@@ -1,0 +1,37 @@
+[req]
+default_bits       = 2048
+prompt             = no
+default_md         = sha256
+req_extensions     = req_ext
+distinguished_name = dn
+
+[dn]
+C  = IN
+ST = Karnataka
+L  = Bengaluru
+O  = Nexora Technologies
+OU = Enterprise IAM Lab
+CN = *.nexora.test
+
+[req_ext]
+subjectAltName = @alt_names
+keyUsage = critical, digitalSignature, keyEncipherment
+extendedKeyUsage = serverAuth, clientAuth
+
+[alt_names]
+DNS.1  = nexora.test
+DNS.2  = *.nexora.test
+DNS.3  = *.corp.nexora.test
+DNS.4  = identityforge.nexora.test
+DNS.5  = iga.nexora.test
+DNS.6  = sso.nexora.test
+DNS.7  = portal.nexora.test
+DNS.8  = helpdesk.nexora.test
+DNS.9  = files.nexora.test
+DNS.10 = analytics.nexora.test
+DNS.11 = pam.nexora.test
+DNS.12 = vault.nexora.test
+DNS.13 = security.nexora.test
+DNS.14 = dc01.corp.nexora.test
+DNS.15 = localhost
+IP.1   = 127.0.0.1

@@ -1,0 +1,35 @@
+[project]
+name = "identity360"
+version = "1.0.0"
+description = "Enterprise Identity Governance, Administration & Lifecycle Management Platform for Nexora Technologies"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.166.0",
+  "uvicorn[standard]==0.56.0",
+  "pydantic==2.14.4",
+  "pydantic-settings==2.16.4",
+  "sqlalchemy==2.1.10",
+  "psycopg[binary]==3.3.10",
+  "httpx==0.29.0",
+  "ldap3==2.9.1",
+  "pyjwt[crypto]==2.15.1",
+  "defusedxml==0.7.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["backend"]
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+ignore = ["B008"]
+
+[tool.mypy]
+python_version = "3.12"
+mypy_path = "backend"
+explicit_package_bases = true
+ignore_missing_imports = true

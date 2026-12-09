@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+      oid="10000000-0000-0000-0000-000000000302">
+    <name>ROLE_FINANCE_PAYMENT_CREATOR</name>
+    <displayName>Finance Payment Creator</displayName>
+    <description>Sensitive Finance role allowing payment batch creation; mutually exclusive with Payment Approver (POL-003).</description>
+    <requestable>true</requestable>
+    <riskLevel>high</riskLevel>
+    <assignment>
+        <policyRule>
+            <name>POL-003 SoD Payment Creator vs Payment Approver</name>
+            <policyConstraints>
+                <exclusion>
+                    <targetRef oid="10000000-0000-0000-0000-000000000303" type="RoleType"/>
+                </exclusion>
+            </policyConstraints>
+            <policyActions>
+                <enforcement/>
+            </policyActions>
+        </policyRule>
+    </assignment>
+    <assignment>
+        <policyRule>
+            <name>POL-004 Manager and Role Owner Approval</name>
+            <policyConstraints>
+                <assignment/>
+            </policyConstraints>
+            <policyActions>
+                <approval>
+                    <approvalSchema>
+                        <stage>
+                            <name>Line Manager Approval</name>
+                            <approverExpression>
+                                <script>
+                                    <code>midpoint.getManagersOidsExceptUser(object)</code>
+                                </script>
+                            </approverExpression>
+                            <outcomeIfNoApprovers>reject</outcomeIfNoApprovers>
+                        </stage>
+                        <stage>
+                            <name>Security Administrator Backup Approval</name>
+                            <approverRef oid="00000000-0000-0000-0000-000000000002" type="UserType"/>
+                        </stage>
+                    </approvalSchema>
+                </approval>
+            </policyActions>
+        </policyRule>
+    </assignment>
+</role>

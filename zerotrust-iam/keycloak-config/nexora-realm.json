@@ -1,0 +1,275 @@
+{
+  "realm": "nexora",
+  "enabled": true,
+  "displayName": "Nexora Technologies SSO",
+  "sslRequired": "none",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": true,
+  "editUsernameAllowed": false,
+  "eventsEnabled": true,
+  "eventsExpiration": 604800,
+  "adminEventsEnabled": true,
+  "adminEventsDetailsEnabled": true,
+  "scimApiEnabled": true,
+  "bruteForceProtected": true,
+  "permanentLockout": false,
+  "maxFailureWaitSeconds": 900,
+  "minimumQuickLoginWaitSeconds": 60,
+  "waitIncrementSeconds": 60,
+  "quickLoginCheckMilliSeconds": 1000,
+  "maxDeltaTimeSeconds": 43200,
+  "failureFactor": 5,
+  "accessTokenLifespan": 300,
+  "accessTokenLifespanForImplicitFlow": 300,
+  "ssoSessionIdleTimeout": 1800,
+  "ssoSessionMaxLifespan": 28800,
+  "offlineSessionIdleTimeout": 2592000,
+  "revokeRefreshToken": true,
+  "refreshTokenMaxReuse": 0,
+  "passwordPolicy": "length(12) and upperCase(1) and lowerCase(1) and digits(1) and specialChars(1) and notUsername",
+  "otpPolicyType": "totp",
+  "otpPolicyAlgorithm": "HmacSHA1",
+  "otpPolicyDigits": 6,
+  "otpPolicyPeriod": 30,
+  "webAuthnPolicyRpEntityName": "Nexora Technologies",
+  "webAuthnPolicyRpId": "localhost",
+  "webAuthnPolicyUserVerificationRequirement": "preferred",
+  "roles": {
+    "realm": [
+      { "name": "nexora-employee", "description": "Standard employee birthright role" },
+      { "name": "nexora-contractor", "description": "Time-limited contractor role" },
+      { "name": "it-developer", "description": "IT developer role" },
+      { "name": "it-sysadmin", "description": "IT system administrator role" },
+      { "name": "finance-accountant", "description": "Finance accountant role" },
+      { "name": "finance-payment-creator", "description": "Finance payment creator" },
+      { "name": "finance-payment-approver", "description": "Finance payment approver" },
+      { "name": "hr-executive", "description": "HR executive" },
+      { "name": "hr-manager", "description": "HR manager" },
+      { "name": "sales-executive", "description": "Sales executive" },
+      { "name": "sales-manager", "description": "Sales manager" },
+      { "name": "ops-operator", "description": "Operations operator" },
+      { "name": "ops-manager", "description": "Operations manager" },
+      { "name": "pam-jit-eligible", "description": "Eligible for PrivilegeGuard JIT access" },
+      { "name": "service-account", "description": "Authorized M2M service account" }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "nexora-portal",
+      "name": "Nexora Employee Portal",
+      "enabled": true,
+      "publicClient": true,
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "implicitFlowEnabled": false,
+      "attributes": {
+        "pkce.code.challenge.method": "S256",
+        "post.logout.redirect.uris": "http://localhost:3002/*##https://portal.nexora.test/*##http://localhost:3000/*"
+      },
+      "redirectUris": [
+        "http://localhost:3002/*",
+        "http://localhost:3000/*",
+        "https://portal.nexora.test/*",
+        "https://identityforge.nexora.test/*"
+      ],
+      "webOrigins": [
+        "http://localhost:3002",
+        "http://localhost:3000",
+        "https://portal.nexora.test",
+        "https://identityforge.nexora.test"
+      ],
+      "protocolMappers": [
+        { "name": "aud-nexora-business-api", "protocol": "openid-connect", "protocolMapper": "oidc-audience-mapper", "config": { "included.client.audience": "nexora-business-api", "id.token.claim": "false", "access.token.claim": "true" } },
+        { "name": "attr-department", "protocol": "openid-connect", "protocolMapper": "oidc-usermodel-attribute-mapper", "config": { "user.attribute": "department", "claim.name": "department", "jsonType.label": "String", "id.token.claim": "true", "access.token.claim": "true", "userinfo.token.claim": "true" } },
+        { "name": "attr-employee-id", "protocol": "openid-connect", "protocolMapper": "oidc-usermodel-attribute-mapper", "config": { "user.attribute": "employee_id", "claim.name": "employee_id", "jsonType.label": "String", "id.token.claim": "true", "access.token.claim": "true", "userinfo.token.claim": "true" } },
+        { "name": "attr-employment-type", "protocol": "openid-connect", "protocolMapper": "oidc-usermodel-attribute-mapper", "config": { "user.attribute": "employment_type", "claim.name": "employment_type", "jsonType.label": "String", "id.token.claim": "true", "access.token.claim": "true", "userinfo.token.claim": "true" } },
+        { "name": "top-level-roles", "protocol": "openid-connect", "protocolMapper": "oidc-usermodel-realm-role-mapper", "config": { "multivalued": "true", "claim.name": "roles", "jsonType.label": "String", "id.token.claim": "true", "access.token.claim": "true", "userinfo.token.claim": "true" } }
+      ]
+    },
+    {
+      "clientId": "nexora-business-api",
+      "name": "ZeroTrust Protected Business API",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "NexoraBusinessApiSecret2026!",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "serviceAccountsEnabled": true,
+      "bearerOnly": false,
+      "redirectUris": ["http://localhost:8002/*", "https://portal.nexora.test/*"],
+      "webOrigins": ["+"],
+      "protocolMappers": [
+        { "name": "aud-nexora-business-api", "protocol": "openid-connect", "protocolMapper": "oidc-audience-mapper", "config": { "included.client.audience": "nexora-business-api", "id.token.claim": "false", "access.token.claim": "true" } },
+        { "name": "attr-department", "protocol": "openid-connect", "protocolMapper": "oidc-usermodel-attribute-mapper", "config": { "user.attribute": "department", "claim.name": "department", "jsonType.label": "String", "id.token.claim": "true", "access.token.claim": "true", "userinfo.token.claim": "true" } },
+        { "name": "attr-employee-id", "protocol": "openid-connect", "protocolMapper": "oidc-usermodel-attribute-mapper", "config": { "user.attribute": "employee_id", "claim.name": "employee_id", "jsonType.label": "String", "id.token.claim": "true", "access.token.claim": "true", "userinfo.token.claim": "true" } },
+        { "name": "attr-employment-type", "protocol": "openid-connect", "protocolMapper": "oidc-usermodel-attribute-mapper", "config": { "user.attribute": "employment_type", "claim.name": "employment_type", "jsonType.label": "String", "id.token.claim": "true", "access.token.claim": "true", "userinfo.token.claim": "true" } },
+        { "name": "top-level-roles", "protocol": "openid-connect", "protocolMapper": "oidc-usermodel-realm-role-mapper", "config": { "multivalued": "true", "claim.name": "roles", "jsonType.label": "String", "id.token.claim": "true", "access.token.claim": "true", "userinfo.token.claim": "true" } }
+      ]
+    },
+    {
+      "clientId": "grafana-oss",
+      "name": "Grafana Business Analytics",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "NexoraGrafanaOidcSecret2026!",
+      "standardFlowEnabled": true,
+      "redirectUris": [
+        "http://localhost:3030/login/generic_oauth",
+        "https://analytics.nexora.test/login/generic_oauth"
+      ],
+      "webOrigins": [
+        "http://localhost:3030",
+        "https://analytics.nexora.test"
+      ],
+      "protocolMappers": [
+        { "name": "attr-department", "protocol": "openid-connect", "protocolMapper": "oidc-usermodel-attribute-mapper", "config": { "user.attribute": "department", "claim.name": "department", "jsonType.label": "String", "id.token.claim": "true", "access.token.claim": "true", "userinfo.token.claim": "true" } },
+        { "name": "top-level-roles", "protocol": "openid-connect", "protocolMapper": "oidc-usermodel-realm-role-mapper", "config": { "multivalued": "true", "claim.name": "roles", "jsonType.label": "String", "id.token.claim": "true", "access.token.claim": "true", "userinfo.token.claim": "true" } }
+      ]
+    },
+    {
+      "clientId": "http://localhost:8084/apps/user_saml/saml/metadata",
+      "name": "Nextcloud Enterprise Files (SAML 2.0)",
+      "enabled": true,
+      "protocol": "saml",
+      "frontchannelLogout": true,
+      "attributes": {
+        "saml.assertion.signature": "true",
+        "saml.server.signature": "true",
+        "saml.force.post.binding": "true",
+        "saml.client.signature": "false",
+        "saml.encrypt": "false",
+        "saml_name_id_format": "username",
+        "saml_single_logout_service_url_post": "http://localhost:8084/apps/user_saml/saml/sls",
+        "saml_assertion_consumer_url_post": "http://localhost:8084/apps/user_saml/saml/acs",
+        "saml_assertion_consumer_url_redirect": "http://localhost:8084/apps/user_saml/saml/acs"
+      },
+      "redirectUris": [
+        "http://localhost:8084/*",
+        "http://127.0.0.1:8084/*",
+        "https://files.nexora.test/*"
+      ],
+      "protocolMappers": [
+        { "name": "email", "protocol": "saml", "protocolMapper": "saml-user-property-mapper", "config": { "attribute.nameformat": "Basic", "user.attribute": "email", "attribute.name": "email" } },
+        { "name": "displayName", "protocol": "saml", "protocolMapper": "saml-user-property-mapper", "config": { "attribute.nameformat": "Basic", "user.attribute": "username", "attribute.name": "displayName" } },
+        { "name": "username", "protocol": "saml", "protocolMapper": "saml-user-property-mapper", "config": { "attribute.nameformat": "Basic", "user.attribute": "username", "attribute.name": "username" } },
+        { "name": "role-list", "protocol": "saml", "protocolMapper": "saml-role-list-mapper", "config": { "single": "false", "attribute.nameformat": "Basic", "attribute.name": "Role" } }
+      ]
+    },
+    {
+      "clientId": "https://files.nexora.test/apps/user_saml/saml/metadata",
+      "name": "Nextcloud Enterprise Files (HTTPS SAML 2.0)",
+      "enabled": true,
+      "protocol": "saml",
+      "frontchannelLogout": true,
+      "attributes": {
+        "saml.assertion.signature": "true",
+        "saml.force.post.binding": "true",
+        "saml.client.signature": "false",
+        "saml.encrypt": "false",
+        "saml_name_id_format": "username",
+        "saml_single_logout_service_url_post": "https://files.nexora.test/apps/user_saml/saml/sls",
+        "saml_assertion_consumer_url_post": "https://files.nexora.test/apps/user_saml/saml/acs"
+      },
+      "redirectUris": ["https://files.nexora.test/*"]
+    },
+    {
+      "clientId": "automation-service",
+      "name": "IdentityForge Automation M2M Service",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "NexoraAutoSvc2026!",
+      "standardFlowEnabled": false,
+      "directAccessGrantsEnabled": false,
+      "serviceAccountsEnabled": true,
+      "protocolMappers": [
+        { "name": "aud-nexora-business-api", "protocol": "openid-connect", "protocolMapper": "oidc-audience-mapper", "config": { "included.client.audience": "nexora-business-api", "id.token.claim": "false", "access.token.claim": "true" } },
+        { "name": "top-level-roles", "protocol": "openid-connect", "protocolMapper": "oidc-usermodel-realm-role-mapper", "config": { "multivalued": "true", "claim.name": "roles", "jsonType.label": "String", "id.token.claim": "true", "access.token.claim": "true", "userinfo.token.claim": "true" } }
+      ]
+    }
+  ],
+  "components": {
+    "org.keycloak.storage.UserStorageProvider": [
+      {
+        "name": "nexora-samba-ad",
+        "providerId": "ldap",
+        "subComponents": {
+          "org.keycloak.storage.ldap.mappers.LDAPStorageMapper": [
+            { "name": "username", "providerId": "user-attribute-ldap-mapper", "config": { "ldap.attribute": ["sAMAccountName"], "is.mandatory.in.ldap": ["true"], "always.read.value.from.ldap": ["false"], "read.only": ["true"], "user.model.attribute": ["username"] } },
+            { "name": "first name", "providerId": "user-attribute-ldap-mapper", "config": { "ldap.attribute": ["givenName"], "is.mandatory.in.ldap": ["false"], "always.read.value.from.ldap": ["true"], "read.only": ["true"], "user.model.attribute": ["firstName"] } },
+            { "name": "last name", "providerId": "user-attribute-ldap-mapper", "config": { "ldap.attribute": ["sn"], "is.mandatory.in.ldap": ["false"], "always.read.value.from.ldap": ["true"], "read.only": ["true"], "user.model.attribute": ["lastName"] } },
+            { "name": "email", "providerId": "user-attribute-ldap-mapper", "config": { "ldap.attribute": ["mail"], "is.mandatory.in.ldap": ["false"], "always.read.value.from.ldap": ["true"], "read.only": ["true"], "user.model.attribute": ["email"] } },
+            { "name": "department", "providerId": "user-attribute-ldap-mapper", "config": { "ldap.attribute": ["department"], "is.mandatory.in.ldap": ["false"], "always.read.value.from.ldap": ["true"], "read.only": ["true"], "user.model.attribute": ["department"] } },
+            { "name": "employee_id", "providerId": "user-attribute-ldap-mapper", "config": { "ldap.attribute": ["employeeID"], "is.mandatory.in.ldap": ["false"], "always.read.value.from.ldap": ["true"], "read.only": ["true"], "user.model.attribute": ["employee_id"] } },
+            { "name": "MSAD account controls", "providerId": "msad-user-account-control-mapper", "config": {} },
+            {
+              "name": "group-mapper",
+              "providerId": "group-ldap-mapper",
+              "config": {
+                "groups.dn": ["OU=Groups,DC=corp,DC=nexora,DC=test"],
+                "group.name.ldap.attribute": ["cn"],
+                "group.object.classes": ["group"],
+                "membership.ldap.attribute": ["member"],
+                "mode": ["READ_ONLY"],
+                "preserve.group.inheritance": ["true"]
+              }
+            }
+          ]
+        },
+        "config": {
+          "vendor": ["ad"],
+          "connectionUrl": ["ldap://samba-ad:389"],
+          "bindDn": ["CN=Administrator,CN=Users,DC=corp,DC=nexora,DC=test"],
+          "bindCredential": ["NexoraSambaAdmin2026!"],
+          "usersDn": ["OU=Employees,DC=corp,DC=nexora,DC=test"],
+          "usernameLDAPAttribute": ["sAMAccountName"],
+          "rdnLDAPAttribute": ["cn"],
+          "uuidLDAPAttribute": ["objectGUID"],
+          "userObjectClasses": ["person, organizationalPerson, user"],
+          "editMode": ["READ_ONLY"],
+          "syncRegistrations": ["false"],
+          "importEnabled": ["true"],
+          "batchSizeForSync": ["500"],
+          "periodicFullSync": ["true"],
+          "fullSyncPeriod": ["3600"]
+        }
+      }
+    ]
+  },
+  "users": [
+    {
+      "username": "rahul.sharma",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Rahul",
+      "lastName": "Sharma",
+      "email": "rahul.sharma@nexora.test",
+      "attributes": { "employee_id": ["EMP-0006"], "department": ["Finance"], "employment_type": ["Full-Time"] },
+      "credentials": [{ "type": "password", "value": "NexoraUser2026!", "temporary": false }],
+      "realmRoles": ["nexora-employee", "finance-accountant"]
+    },
+    {
+      "username": "priya.nair",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Priya",
+      "lastName": "Nair",
+      "email": "priya.nair@nexora.test",
+      "attributes": { "employee_id": ["EMP-0002"], "department": ["Finance"], "employment_type": ["Full-Time"] },
+      "credentials": [{ "type": "password", "value": "NexoraUser2026!", "temporary": false }],
+      "realmRoles": ["nexora-employee", "finance-accountant", "finance-payment-approver"]
+    },
+    {
+      "username": "arjun.mehta",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Arjun",
+      "lastName": "Mehta",
+      "email": "arjun.mehta@nexora.test",
+      "attributes": { "employee_id": ["EMP-0001"], "department": ["IT"], "employment_type": ["Full-Time"] },
+      "credentials": [{ "type": "password", "value": "NexoraUser2026!", "temporary": false }],
+      "realmRoles": ["nexora-employee", "it-sysadmin", "pam-jit-eligible"]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<task xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+      xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+      xmlns:org="http://midpoint.evolveum.com/xml/ns/public/common/org-3"
+      oid="30000000-0000-0000-0000-000000000002">
+    <name>Nexora HR PostgreSQL Authoritative Import</name>
+    <assignment>
+        <targetRef oid="00000000-0000-0000-0000-000000000503" relation="org:default" type="c:ArchetypeType"/>
+    </assignment>
+    <ownerRef oid="00000000-0000-0000-0000-000000000002" type="UserType"/>
+    <executionState>runnable</executionState>
+    <objectRef oid="ef2bc95b-76e0-48e2-a6d6-3d4f02d3e102" type="ResourceType"/>
+    <binding>loose</binding>
+    <activity>
+        <work>
+            <import>
+                <resourceObjects>
+                    <resourceRef oid="ef2bc95b-76e0-48e2-a6d6-3d4f02d3e102" type="ResourceType"/>
+                    <kind>account</kind>
+                    <intent>default</intent>
+                </resourceObjects>
+            </import>
+        </work>
+    </activity>
+    <schedule>
+        <recurrence>recurring</recurrence>
+        <interval>3600</interval>
+    </schedule>
+</task>

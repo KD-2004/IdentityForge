@@ -1,0 +1,10 @@
+{
+  "report_type": "orphaned-accounts",
+  "generated_at": "2026-12-09T12:24:49.854374+00:00",
+  "frameworks": [
+    "ISO 27001:A.5.16",
+    "CIS Controls v8:5.1"
+  ],
+  "orphaned_accounts": [],
+  "findings": []
+}

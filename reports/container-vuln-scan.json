@@ -1,0 +1,262 @@
+{
+  "generated_at": "2026-12-09T12:07:13.336201+00:00",
+  "scanner": "aquasec/trivy:0.58.2 (offline cached DB)",
+  "severity_filter": [
+    "CRITICAL",
+    "HIGH"
+  ],
+  "images_scanned": 19,
+  "images_succeeded": 19,
+  "images_failed": 0,
+  "total_critical": 136,
+  "total_high": 3567,
+  "results": [
+    {
+      "image": "postgres:16-alpine",
+      "status": "scanned",
+      "critical": 1,
+      "high": 25,
+      "fixable_critical_high": 26,
+      "sample_cves": [
+        "CVE-2025-68121",
+        "CVE-2025-61726",
+        "CVE-2025-61729",
+        "CVE-2026-111943",
+        "CVE-2026-25679"
+      ]
+    },
+    {
+      "image": "mariadb:10.11",
+      "status": "scanned",
+      "critical": 1,
+      "high": 27,
+      "fixable_critical_high": 28,
+      "sample_cves": [
+        "CVE-2026-136270",
+        "CVE-2025-68121",
+        "CVE-2025-61726",
+        "CVE-2025-61729",
+        "CVE-2026-111943"
+      ]
+    },
+    {
+      "image": "redis:7-alpine",
+      "status": "scanned",
+      "critical": 0,
+      "high": 7,
+      "fixable_critical_high": 7,
+      "sample_cves": [
+        "CVE-2026-140044",
+        "CVE-2026-107494",
+        "CVE-2026-124709"
+      ]
+    },
+    {
+      "image": "nginx:1.27-alpine",
+      "status": "scanned",
+      "critical": 3,
+      "high": 77,
+      "fixable_critical_high": 80,
+      "sample_cves": [
+        "CVE-2026-111497",
+        "CVE-2026-140044",
+        "CVE-2026-33630",
+        "CVE-2026-5773",
+        "CVE-2026-6276"
+      ]
+    },
+    {
+      "image": "coredns/coredns:1.12.0",
+      "status": "scanned",
+      "critical": 2,
+      "high": 58,
+      "fixable_critical_high": 60,
+      "sample_cves": [
+        "CVE-2025-29786",
+        "CVE-2025-68156",
+        "CVE-2025-30204",
+        "CVE-2026-63209",
+        "CVE-2025-59530"
+      ]
+    },
+    {
+      "image": "axllent/mailpit:v1.21",
+      "status": "scanned",
+      "critical": 3,
+      "high": 81,
+      "fixable_critical_high": 84,
+      "sample_cves": [
+        "CVE-2026-140044",
+        "CVE-2026-31789",
+        "CVE-2024-12797",
+        "CVE-2025-15467",
+        "CVE-2025-69421"
+      ]
+    },
+    {
+      "image": "openpolicyagent/opa:1.23.0-static",
+      "status": "scanned",
+      "critical": 0,
+      "high": 0,
+      "fixable_critical_high": 0,
+      "sample_cves": []
+    },
+    {
+      "image": "quay.io/openbao/openbao:2.1.0",
+      "status": "scanned",
+      "critical": 4,
+      "high": 86,
+      "fixable_critical_high": 86,
+      "sample_cves": [
+        "CVE-2026-4878",
+        "CVE-2026-31789",
+        "CVE-2024-12797",
+        "CVE-2025-15467",
+        "CVE-2025-69421"
+      ]
+    },
+    {
+      "image": "grafana/grafana-oss:11.4.0",
+      "status": "scanned",
+      "critical": 9,
+      "high": 144,
+      "fixable_critical_high": 152,
+      "sample_cves": [
+        "CVE-2026-31789",
+        "CVE-2024-12797",
+        "CVE-2025-15467",
+        "CVE-2025-69421",
+        "CVE-2026-28387"
+      ]
+    },
+    {
+      "image": "nextcloud:31.0.14-apache",
+      "status": "scanned",
+      "critical": 53,
+      "high": 1776,
+      "fixable_critical_high": 1636,
+      "sample_cves": [
+        "CVE-2026-119618",
+        "CVE-2026-106023",
+        "CVE-2026-28780",
+        "CVE-2026-34355",
+        "CVE-2026-42536"
+      ]
+    },
+    {
+      "image": "evolveum/midpoint:4.9.9-alpine",
+      "status": "scanned",
+      "critical": 2,
+      "high": 25,
+      "fixable_critical_high": 27,
+      "sample_cves": [
+        "CVE-2026-140044",
+        "CVE-2026-107494",
+        "CVE-2026-124709",
+        "CVE-2026-109908",
+        "CVE-2026-89407"
+      ]
+    },
+    {
+      "image": "glpi/glpi:11.0.14",
+      "status": "scanned",
+      "critical": 5,
+      "high": 321,
+      "fixable_critical_high": 172,
+      "sample_cves": [
+        "CVE-2026-54369",
+        "CVE-2026-76642",
+        "CVE-2026-78408",
+        "CVE-2026-78409",
+        "CVE-2026-78410"
+      ]
+    },
+    {
+      "image": "quay.io/keycloak/keycloak:26.8.2",
+      "status": "scanned",
+      "critical": 0,
+      "high": 2,
+      "fixable_critical_high": 1,
+      "sample_cves": [
+        "CVE-2026-91403",
+        "CVE-2026-102554"
+      ]
+    },
+    {
+      "image": "jumpserver/jms_all:v4.10.22",
+      "status": "scanned",
+      "critical": 25,
+      "high": 531,
+      "fixable_critical_high": 395,
+      "sample_cves": [
+        "CVE-2026-76642",
+        "CVE-2026-78408",
+        "CVE-2026-78409",
+        "CVE-2026-78410",
+        "CVE-2026-12064"
+      ]
+    },
+    {
+      "image": "wazuh/wazuh-manager:4.10.5",
+      "status": "scanned",
+      "critical": 9,
+      "high": 164,
+      "fixable_critical_high": 173,
+      "sample_cves": [
+        "CVE-2026-84243",
+        "CVE-2026-129975",
+        "CVE-2026-107364",
+        "CVE-2026-112319",
+        "CVE-2026-112320"
+      ]
+    },
+    {
+      "image": "wazuh/wazuh-indexer:4.10.5",
+      "status": "scanned",
+      "critical": 13,
+      "high": 133,
+      "fixable_critical_high": 146,
+      "sample_cves": [
+        "CVE-2026-84243",
+        "CVE-2026-129975",
+        "CVE-2026-107364",
+        "CVE-2026-112319",
+        "CVE-2026-112320"
+      ]
+    },
+    {
+      "image": "wazuh/wazuh-dashboard:4.10.5",
+      "status": "scanned",
+      "critical": 6,
+      "high": 106,
+      "fixable_critical_high": 112,
+      "sample_cves": [
+        "CVE-2026-84243",
+        "CVE-2026-129975",
+        "CVE-2026-107364",
+        "CVE-2026-112319",
+        "CVE-2026-112320"
+      ]
+    },
+    {
+      "image": "identityforge-samba-ad",
+      "status": "scanned",
+      "critical": 0,
+      "high": 2,
+      "fixable_critical_high": 2,
+      "sample_cves": [
+        "CVE-2026-136270"
+      ]
+    },
+    {
+      "image": "identityforge-linux-web-01",
+      "status": "scanned",
+      "critical": 0,
+      "high": 2,
+      "fixable_critical_high": 2,
+      "sample_cves": [
+        "CVE-2026-136270"
+      ]
+    }
+  ]
+}

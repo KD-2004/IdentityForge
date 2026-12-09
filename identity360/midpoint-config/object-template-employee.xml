@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objectTemplate xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+                xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+                xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3"
+                oid="20000000-0000-0000-0000-000000000099">
+    <name>Nexora Employee Birthright &amp; ABAC Template</name>
+    <description>Assigns POL-001 birthright role, POL-005 contractor limitation, and POL-006 department roles from attributes.</description>
+
+    <mapping>
+        <name>pol-001-birthright-standard-employee</name>
+        <strength>strong</strength>
+        <source><path>name</path></source>
+        <source><path>subtype</path></source>
+        <source><path>employeeNumber</path></source>
+        <expression>
+            <assignmentTargetSearch>
+                <targetType>c:RoleType</targetType>
+                <oid>10000000-0000-0000-0000-000000000101</oid>
+            </assignmentTargetSearch>
+        </expression>
+        <target><path>assignment</path></target>
+        <condition>
+            <script>
+                <code>name != 'administrator' &amp;&amp; employeeNumber != null &amp;&amp; subtype != 'Contractor'</code>
+            </script>
+        </condition>
+    </mapping>
+
+    <mapping>
+        <name>pol-005-contractor-limited</name>
+        <strength>strong</strength>
+        <source><path>name</path></source>
+        <source><path>subtype</path></source>
+        <source><path>employeeNumber</path></source>
+        <expression>
+            <assignmentTargetSearch>
+                <targetType>c:RoleType</targetType>
+                <oid>10000000-0000-0000-0000-000000000102</oid>
+            </assignmentTargetSearch>
+        </expression>
+        <target><path>assignment</path></target>
+        <condition>
+            <script>
+                <code>name != 'administrator' &amp;&amp; employeeNumber != null &amp;&amp; subtype == 'Contractor'</code>
+            </script>
+        </condition>
+    </mapping>
+
+    <mapping>
+        <name>pol-006-abac-department-role</name>
+        <strength>strong</strength>
+        <source><path>name</path></source>
+        <source><path>organizationalUnit</path></source>
+        <source><path>employeeNumber</path></source>
+        <expression>
+            <script>
+                <code>
+                    import com.evolveum.midpoint.xml.ns._public.common.common_3.AssignmentType
+                    import com.evolveum.midpoint.xml.ns._public.common.common_3.ObjectReferenceType
+                    import com.evolveum.midpoint.xml.ns._public.common.common_3.RoleType
+                    def deptMap = [
+                        'IT'        : '10000000-0000-0000-0000-000000000201',
+                        'Finance'   : '10000000-0000-0000-0000-000000000301',
+                        'HR'        : '10000000-0000-0000-0000-000000000401',
+                        'Sales'     : '10000000-0000-0000-0000-000000000501',
+                        'Operations': '10000000-0000-0000-0000-000000000601'
+                    ]
+                    def roleOid = deptMap.get(organizationalUnit?.toString())
+                    if (!roleOid) return null
+                    def a = new AssignmentType()
+                    def ref = new ObjectReferenceType()
+                    ref.setOid(roleOid)
+                    ref.setType(RoleType.COMPLEX_TYPE)
+                    a.setTargetRef(ref)
+                    return a
+                </code>
+            </script>
+        </expression>
+        <target><path>assignment</path></target>
+        <condition>
+            <script>
+                <code>name != 'administrator' &amp;&amp; employeeNumber != null &amp;&amp; organizationalUnit != null</code>
+            </script>
+        </condition>
+    </mapping>
+</objectTemplate>

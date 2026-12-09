@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+      xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3"
+      xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3"
+      oid="10000000-0000-0000-0000-000000000101">
+    <name>ROLE_EMPLOYEE_STANDARD</name>
+    <displayName>Standard Employee Access (Birthright POL-001)</displayName>
+    <description>Birthright role automatically assigned to every active full-time or intern employee.</description>
+    <requestable>false</requestable>
+    <riskLevel>low</riskLevel>
+    <inducement>
+        <construction>
+            <resourceRef oid="ef2bc95b-76e0-48e2-a6d6-3d4f02d3e101" type="ResourceType"/>
+            <kind>account</kind>
+            <intent>default</intent>
+            <association>
+                <ref>ri:group</ref>
+                <outbound>
+                    <expression>
+                        <associationTargetSearch>
+                            <filter>
+                                <q:text>attributes/cn = "Nexora-All-Employees"</q:text>
+                            </filter>
+                            <searchStrategy>onResource</searchStrategy>
+                        </associationTargetSearch>
+                    </expression>
+                </outbound>
+            </association>
+        </construction>
+    </inducement>
+</role>

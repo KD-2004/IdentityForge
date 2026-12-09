@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+      oid="10000000-0000-0000-0000-000000000303">
+    <name>ROLE_FINANCE_PAYMENT_APPROVER</name>
+    <displayName>Finance Payment Approver</displayName>
+    <description>Critical Finance role authorizing outbound disbursements; excluded from Payment Creator.</description>
+    <requestable>true</requestable>
+    <riskLevel>critical</riskLevel>
+    <assignment>
+        <policyRule>
+            <name>POL-003 SoD Payment Approver vs Payment Creator</name>
+            <policyConstraints>
+                <exclusion>
+                    <targetRef oid="10000000-0000-0000-0000-000000000302" type="RoleType"/>
+                </exclusion>
+            </policyConstraints>
+            <policyActions>
+                <enforcement/>
+            </policyActions>
+        </policyRule>
+    </assignment>
+</role>

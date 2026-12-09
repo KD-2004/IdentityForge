@@ -1,0 +1,1767 @@
+{
+  "report_type": "audit-evidence",
+  "generated_at": "2026-12-09T12:24:49.920332+00:00",
+  "frameworks": [
+    "ISO 27001:A.8.15",
+    "NIST SP 800-53:AU-2",
+    "ZeroTrust:Logging"
+  ],
+  "total_events": 195,
+  "rows": [
+    {
+      "event_id": "3930c8e7-7f4b-4491-bfe3-6cb8a9e98ac6",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T12:24:00.822062+00:00"
+    },
+    {
+      "event_id": "3a63c902-cfa1-4637-bc5e-29f99c31b6a4",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T12:22:00.032934+00:00"
+    },
+    {
+      "event_id": "51d85a5f-0f93-4719-a880-b21c73f6c18b",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T12:19:58.477565+00:00"
+    },
+    {
+      "event_id": "5d24ec92-0504-4cf7-9f8e-6a4de5fa63fd",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T12:17:54.758544+00:00"
+    },
+    {
+      "event_id": "8403a063-1060-4aff-a9d9-66d49dbf5c26",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T12:07:16.660055+00:00"
+    },
+    {
+      "event_id": "d18ebde8-0543-488f-910d-c8601ccd4bd5",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T12:05:15.337604+00:00"
+    },
+    {
+      "event_id": "5a118a53-4f0c-45be-aa49-3d53a815c63c",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T12:03:12.529680+00:00"
+    },
+    {
+      "event_id": "f4e050f7-3d6c-4361-940c-132f1fa4ca23",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T12:01:10.186057+00:00"
+    },
+    {
+      "event_id": "9a214fa0-d989-45c6-b767-71d447f4792f",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:59:07.579601+00:00"
+    },
+    {
+      "event_id": "071528e1-08d2-42a9-a2cc-8719db238822",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:57:05.488381+00:00"
+    },
+    {
+      "event_id": "a95390ad-66c0-4b0a-b9d5-3e07eaa1b176",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:55:02.262959+00:00"
+    },
+    {
+      "event_id": "60ca8fff-00b5-4a48-9ae7-38398f6ee5e3",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:52:59.345876+00:00"
+    },
+    {
+      "event_id": "f8865b39-2eb2-4d80-88da-115a65f30144",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:50:58.129467+00:00"
+    },
+    {
+      "event_id": "fc5acde6-ee42-47da-ac42-e4ef397e9f55",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:48:54.516142+00:00"
+    },
+    {
+      "event_id": "3e2288aa-802a-4f88-9ee0-377050b45d9c",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:46:52.614508+00:00"
+    },
+    {
+      "event_id": "9d5bfc42-42ce-4a3e-8d84-5cf757b7bfb2",
+      "actor": "e2e-runner",
+      "action": "lifecycle.leaver",
+      "target": "EMP-9365",
+      "outcome": "success",
+      "correlation_id": "3e3ecf01-91ce-4a58-9a8f-744400754cbf",
+      "occurred_at": "2026-12-09T11:46:42.670028+00:00"
+    },
+    {
+      "event_id": "99a99499-d536-414d-ab27-bec30b584b7a",
+      "actor": "identity360-leaver-webhook",
+      "action": "pam.employee_offboard_revoked",
+      "target": "EMP-9365",
+      "outcome": "success",
+      "correlation_id": "652b0ce6-0914-42f3-b419-38036b655f8b",
+      "occurred_at": "2026-12-09T11:46:41.146099+00:00"
+    },
+    {
+      "event_id": "9faa2bb8-8ed0-446f-a7aa-20bc83913292",
+      "actor": "e2e-runner",
+      "action": "provisioning.leaver",
+      "target": "EMP-9365",
+      "outcome": "success",
+      "correlation_id": "c300ea98-8186-49d9-9a52-699821298cf1",
+      "occurred_at": "2026-12-09T11:46:33.580222+00:00"
+    },
+    {
+      "event_id": "b24ddd22-72cd-4195-8a84-f0ed2abf77e3",
+      "actor": "jit-expiry-worker",
+      "action": "openbao.lease_expired_revoked",
+      "target": "database/creds/finance-readonly/Ups4OHrcNfk2Jofh9dAFinAG",
+      "outcome": "success",
+      "correlation_id": "55024a4e-9643-4b28-ba18-df534d8b7a9c",
+      "occurred_at": "2026-12-09T11:46:23.862181+00:00"
+    },
+    {
+      "event_id": "16644b37-1e98-422d-8808-15af9c44151e",
+      "actor": "EMP-9365",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "d510596f-3f30-42a0-8fa6-f3ca36f289f7",
+      "occurred_at": "2026-12-09T11:46:21.059586+00:00"
+    },
+    {
+      "event_id": "ee592268-6f12-45fb-8746-447c04e9afb3",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-9365:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "cd0e7191-9ec0-40ef-b9b3-a06dac153c84",
+      "occurred_at": "2026-12-09T11:46:10.565873+00:00"
+    },
+    {
+      "event_id": "84dd1bea-98d2-4e4c-8fdd-9e85972bb0d8",
+      "actor": "EMP-9365",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "f9700766-3610-44f1-b0a9-5c2ef3b41804",
+      "occurred_at": "2026-12-09T11:46:05.097527+00:00"
+    },
+    {
+      "event_id": "a57886e1-c0d5-4e8f-874c-b7a554b07579",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:44:48.294748+00:00"
+    },
+    {
+      "event_id": "3f5b1a64-1b4d-465f-b793-e23cef27ef0e",
+      "actor": "e2e-runner",
+      "action": "lifecycle.joiner",
+      "target": "EMP-9365",
+      "outcome": "success",
+      "correlation_id": "481f0823-bc06-4ce4-8d5d-5dffd30eeda6",
+      "occurred_at": "2026-12-09T11:44:40.268254+00:00"
+    },
+    {
+      "event_id": "ecf9c50e-48ef-4ba7-b9c4-37c87900581a",
+      "actor": "e2e-runner",
+      "action": "provisioning.joiner",
+      "target": "EMP-9365",
+      "outcome": "success",
+      "correlation_id": "49f19220-9399-4d44-b1e8-7c21b6d4fa57",
+      "occurred_at": "2026-12-09T11:44:37.787322+00:00"
+    },
+    {
+      "event_id": "c6688ec4-4415-4cd8-b6f1-bf3de08e24b4",
+      "actor": "e2e-runner",
+      "action": "employees.seed",
+      "target": "dataset:500",
+      "outcome": "success",
+      "correlation_id": "76352d84-b00f-4de1-a39e-ea1224b9a6a5",
+      "occurred_at": "2026-12-09T11:44:32.812909+00:00"
+    },
+    {
+      "event_id": "0878ef43-b213-4475-a80f-3c12a74e4dfa",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/jM0xtUnwfnDhFem6lLODNmom",
+      "outcome": "revoked",
+      "correlation_id": "f3b6e9f2-b2a4-4a8c-9e1b-29acf75c210a",
+      "occurred_at": "2026-12-09T11:44:10.935217+00:00"
+    },
+    {
+      "event_id": "38573c3d-8129-4402-91c3-40b0fa3cbd99",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "ffc32344-13b5-4792-9ce1-6e9afe7f287c",
+      "occurred_at": "2026-12-09T11:44:07.927953+00:00"
+    },
+    {
+      "event_id": "aa92541d-f031-4d4f-8dc1-5d0c98095841",
+      "actor": "pam-admin",
+      "action": "openbao.lease_revoked",
+      "target": "database/creds/finance-readonly/iV6Y9dWkbofDFJaZ74OXFNAT",
+      "outcome": "success",
+      "correlation_id": "ab44ecde-4c08-4ad9-bea1-c012da43743a",
+      "occurred_at": "2026-12-09T11:44:07.163641+00:00"
+    },
+    {
+      "event_id": "a3d398f5-fa50-4a12-8124-fe030ea2631d",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "370c3ee0-69a2-48d0-966f-f1839458cc92",
+      "occurred_at": "2026-12-09T11:44:06.377624+00:00"
+    },
+    {
+      "event_id": "7b9e91e8-ecc6-4949-bf02-d03ad387ac65",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "306a8cca-bae1-4365-929d-c0126741078f",
+      "occurred_at": "2026-12-09T11:44:00.338876+00:00"
+    },
+    {
+      "event_id": "4abc5994-be48-47d8-8fa5-161d1cdefd29",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "a4cc6642-9ea1-419e-bbe4-0272739daf88",
+      "occurred_at": "2026-12-09T11:43:46.320235+00:00"
+    },
+    {
+      "event_id": "9a6e864a-f3e8-4f19-a5fb-45285543b3aa",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "1dcf2f13-e708-46b8-a2b0-c036cbdb000e",
+      "occurred_at": "2026-12-09T11:43:21.256486+00:00"
+    },
+    {
+      "event_id": "07ad93be-712f-4ed2-8bc3-bc0577a46c8f",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "b2f75366-5c45-4bc6-9093-912174ddf52b",
+      "occurred_at": "2026-12-09T11:43:11.759809+00:00"
+    },
+    {
+      "event_id": "fe12892e-a3c5-4ad2-bcfc-168faccc15c3",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:42:46.655710+00:00"
+    },
+    {
+      "event_id": "670440de-58b2-4f6c-b1ea-ec0d375a1387",
+      "actor": "iga-console",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "2f1ec561-e821-4270-8864-bded78a8e401",
+      "occurred_at": "2026-12-09T11:42:05.762995+00:00"
+    },
+    {
+      "event_id": "a2688407-035a-455b-a289-de419147b7f1",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:40:44.682607+00:00"
+    },
+    {
+      "event_id": "c694dfb2-cbe4-4b2f-a9c1-71fa3475e443",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:38:43.022731+00:00"
+    },
+    {
+      "event_id": "5a1ed793-33c2-4abc-a492-905f3249bb3d",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:36:30.183366+00:00"
+    },
+    {
+      "event_id": "8ffd3090-3ac2-4b6c-b345-8ba55356b926",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:34:29.257340+00:00"
+    },
+    {
+      "event_id": "32b2c44d-1e5b-403c-8545-2c8307be19b2",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:32:28.632291+00:00"
+    },
+    {
+      "event_id": "7fbe85f1-83f9-4c96-abbe-fa0c811edba0",
+      "actor": "ops",
+      "action": "provisioning.retry_resilience_check",
+      "target": "EMP-0006",
+      "outcome": "success",
+      "correlation_id": "806ebd44-3b24-4881-8756-1a181c86b3d0",
+      "occurred_at": "2026-12-09T11:32:18.988972+00:00"
+    },
+    {
+      "event_id": "a5fb5dad-d042-49b8-821c-a86813eb1cd1",
+      "actor": "e2e-runner",
+      "action": "lifecycle.leaver",
+      "target": "EMP-9921",
+      "outcome": "success",
+      "correlation_id": "1c408e32-6c3a-485c-a632-aa0a3f6dab46",
+      "occurred_at": "2026-12-09T11:31:44.302930+00:00"
+    },
+    {
+      "event_id": "23130344-0894-4190-8050-564112334922",
+      "actor": "identity360-leaver-webhook",
+      "action": "pam.employee_offboard_revoked",
+      "target": "EMP-9921",
+      "outcome": "success",
+      "correlation_id": "406c6f94-cc05-4097-a64e-09a4729f47bb",
+      "occurred_at": "2026-12-09T11:31:42.811678+00:00"
+    },
+    {
+      "event_id": "1d502691-8ee6-4262-8d57-139455e42387",
+      "actor": "e2e-runner",
+      "action": "provisioning.leaver",
+      "target": "EMP-9921",
+      "outcome": "success",
+      "correlation_id": "6fab3fbc-4818-41bf-95ed-37d3d1fe901f",
+      "occurred_at": "2026-12-09T11:31:36.642299+00:00"
+    },
+    {
+      "event_id": "18d996fe-e6cb-4023-af86-c39a2558158d",
+      "actor": "jit-expiry-worker",
+      "action": "openbao.lease_expired_revoked",
+      "target": "database/creds/finance-readonly/XUlbxZmv3SqnmOI8MPjjoWbF",
+      "outcome": "success",
+      "correlation_id": "dd35cf4b-9b8d-4d6d-918a-f0b663c58805",
+      "occurred_at": "2026-12-09T11:31:28.412777+00:00"
+    },
+    {
+      "event_id": "348179d3-e8ab-4de1-8e6f-338aaa8ecf6c",
+      "actor": "EMP-9921",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "78097151-52d3-4134-8257-65e95ee0f080",
+      "occurred_at": "2026-12-09T11:31:25.260343+00:00"
+    },
+    {
+      "event_id": "9eb959a9-00d9-40c0-b871-55b1467466b3",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-9921:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "65816e57-601f-4034-bff1-5fcf3ae66726",
+      "occurred_at": "2026-12-09T11:31:14.260238+00:00"
+    },
+    {
+      "event_id": "bd1510a8-17e9-4734-bdc4-10e84406c916",
+      "actor": "EMP-9921",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "cd938815-0cfe-47bf-8e13-bdfff51fc500",
+      "occurred_at": "2026-12-09T11:31:10.163528+00:00"
+    },
+    {
+      "event_id": "7e4997b5-4932-4dcd-a077-c936a5e89ecb",
+      "actor": "e2e-runner",
+      "action": "lifecycle.joiner",
+      "target": "EMP-9921",
+      "outcome": "success",
+      "correlation_id": "e43abcbf-e694-44d6-87d7-1b36f83fd973",
+      "occurred_at": "2026-12-09T11:30:33.915658+00:00"
+    },
+    {
+      "event_id": "4a854742-31de-4f60-ad8b-c4d67622ae39",
+      "actor": "e2e-runner",
+      "action": "provisioning.joiner",
+      "target": "EMP-9921",
+      "outcome": "success",
+      "correlation_id": "8a575b1f-df8e-4d71-9010-5af84a89f4ee",
+      "occurred_at": "2026-12-09T11:30:31.815300+00:00"
+    },
+    {
+      "event_id": "6bfe3cda-da88-481f-b50e-f90a49e0ac95",
+      "actor": "e2e-runner",
+      "action": "employees.seed",
+      "target": "dataset:500",
+      "outcome": "success",
+      "correlation_id": "75806014-7fa3-4a9c-aab6-cc0ea88835d6",
+      "occurred_at": "2026-12-09T11:30:29.406773+00:00"
+    },
+    {
+      "event_id": "86754c87-62c1-42bd-8ecf-3129f04defff",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:30:26.579975+00:00"
+    },
+    {
+      "event_id": "a08f65ff-2e6f-4841-8670-db825d3c7f20",
+      "actor": "e2e-runner",
+      "action": "lifecycle.leaver",
+      "target": "EMP-9570",
+      "outcome": "success",
+      "correlation_id": "190eaa39-2c6f-4480-9289-9a9cab3d410e",
+      "occurred_at": "2026-12-09T11:28:39.653157+00:00"
+    },
+    {
+      "event_id": "51b95891-9ee0-41ef-b35c-2e3bf28f29bd",
+      "actor": "identity360-leaver-webhook",
+      "action": "pam.employee_offboard_revoked",
+      "target": "EMP-9570",
+      "outcome": "success",
+      "correlation_id": "6016e785-4978-4550-a2c6-8fb030bfc308",
+      "occurred_at": "2026-12-09T11:28:38.533112+00:00"
+    },
+    {
+      "event_id": "b03787ee-4628-4764-a69f-97588d136009",
+      "actor": "e2e-runner",
+      "action": "provisioning.leaver",
+      "target": "EMP-9570",
+      "outcome": "success",
+      "correlation_id": "d33964b7-fbfe-46c0-bad4-7e26aef6c0f6",
+      "occurred_at": "2026-12-09T11:28:34.878086+00:00"
+    },
+    {
+      "event_id": "75365b73-a9fb-4b79-bc35-cec8a4309fd8",
+      "actor": "jit-expiry-worker",
+      "action": "openbao.lease_expired_revoked",
+      "target": "database/creds/finance-readonly/BiAV3JTDOgEVQ8T2mCI5pIo6",
+      "outcome": "success",
+      "correlation_id": "110b3e5d-fb0f-4e85-80e1-664797913517",
+      "occurred_at": "2026-12-09T11:28:27.528392+00:00"
+    },
+    {
+      "event_id": "9a61bda8-3667-419f-942c-2e386547703e",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:28:24.812171+00:00"
+    },
+    {
+      "event_id": "835d71a8-c7b3-4620-8819-c4c4bfa48bb6",
+      "actor": "EMP-9570",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "1ecff88e-9c9e-4421-b815-63c2e20cfee5",
+      "occurred_at": "2026-12-09T11:28:24.806124+00:00"
+    },
+    {
+      "event_id": "a57f709c-f10d-432f-8aa3-893f575b6814",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-9570:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "9fb89837-99a0-42d0-9578-317320611d41",
+      "occurred_at": "2026-12-09T11:28:14.532753+00:00"
+    },
+    {
+      "event_id": "9aaec4e0-55cc-4d51-b3ef-28bd0683687f",
+      "actor": "EMP-9570",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "594db4da-f625-4e72-b013-bc749a36fb25",
+      "occurred_at": "2026-12-09T11:28:10.013379+00:00"
+    },
+    {
+      "event_id": "fc785f71-213a-48e2-85fc-7c6a0411e2cc",
+      "actor": "e2e-runner",
+      "action": "lifecycle.joiner",
+      "target": "EMP-9570",
+      "outcome": "success",
+      "correlation_id": "afeff93b-4d18-4c49-89b7-99cb2569d0f4",
+      "occurred_at": "2026-12-09T11:26:59.926128+00:00"
+    },
+    {
+      "event_id": "1ade03e5-24ed-42ce-92d6-ee2cf30bdec4",
+      "actor": "e2e-runner",
+      "action": "provisioning.joiner",
+      "target": "EMP-9570",
+      "outcome": "success",
+      "correlation_id": "5b51ad52-3e54-4f4c-8750-0cf949f7b32f",
+      "occurred_at": "2026-12-09T11:26:57.816222+00:00"
+    },
+    {
+      "event_id": "65ddd0be-2dc9-4ff3-833f-332572640f31",
+      "actor": "e2e-runner",
+      "action": "employees.seed",
+      "target": "dataset:500",
+      "outcome": "success",
+      "correlation_id": "e3508db8-011f-47bf-bc93-763e93510142",
+      "occurred_at": "2026-12-09T11:26:54.528805+00:00"
+    },
+    {
+      "event_id": "9fbaa619-f883-45a0-bcbc-32a50b941992",
+      "actor": "e2e-runner",
+      "action": "employees.seed",
+      "target": "dataset:500",
+      "outcome": "success",
+      "correlation_id": "50c97b78-e147-49f9-93e2-b29f7ae49e67",
+      "occurred_at": "2026-12-09T11:26:25.037426+00:00"
+    },
+    {
+      "event_id": "f58c0731-4b64-44f3-a461-dbe9bd3b6d42",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:26:24.079623+00:00"
+    },
+    {
+      "event_id": "3f03bb63-eb8b-4950-b68c-7c292738eb6d",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:24:23.377105+00:00"
+    },
+    {
+      "event_id": "600d281b-940e-4984-b7f8-b324caa28af9",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "8e59c509-76f5-444a-b565-4caac5ff04a9",
+      "occurred_at": "2026-12-09T11:24:20.191856+00:00"
+    },
+    {
+      "event_id": "5b29cd65-0d9e-4242-a28b-86e45aa53c75",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/URdqo2gFW7lEs3NM9ANOu7X4",
+      "outcome": "revoked",
+      "correlation_id": "f04d55e9-ced3-4d85-abfc-6c7d7fa408bd",
+      "occurred_at": "2026-12-09T11:22:51.204775+00:00"
+    },
+    {
+      "event_id": "1b96f1ad-5399-468c-903b-2d4fd5e7b526",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "b3072753-2cfa-414f-b134-12c24a085558",
+      "occurred_at": "2026-12-09T11:22:49.288716+00:00"
+    },
+    {
+      "event_id": "0559d054-e86a-429b-8c58-d15abf59141c",
+      "actor": "pam-admin",
+      "action": "openbao.lease_revoked",
+      "target": "database/creds/finance-readonly/z5wCfcDXnz1JJ2RuzBbQw8Lw",
+      "outcome": "success",
+      "correlation_id": "fac527dc-dadf-405e-9e37-0271fdda59e2",
+      "occurred_at": "2026-12-09T11:22:48.668004+00:00"
+    },
+    {
+      "event_id": "f7baa352-ec46-4495-8ff1-ac34cdc7173a",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "26de8755-e300-4520-a64f-b496183752e6",
+      "occurred_at": "2026-12-09T11:22:47.990818+00:00"
+    },
+    {
+      "event_id": "a62dcb31-08d4-4457-b977-d3939cf31cc4",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "ef0de7c5-ed89-42bb-a820-31d8b3e8b6a7",
+      "occurred_at": "2026-12-09T11:22:43.028087+00:00"
+    },
+    {
+      "event_id": "461882af-3d01-4921-af12-f80a235d8f84",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "8262912a-b5c6-47ff-a3a8-ae5543d160a6",
+      "occurred_at": "2026-12-09T11:22:33.721407+00:00"
+    },
+    {
+      "event_id": "340936e8-e6dd-439b-92fd-6e2fd7d59323",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "9004c7c6-9217-4394-b1d4-c82d38772f3f",
+      "occurred_at": "2026-12-09T11:22:25.334388+00:00"
+    },
+    {
+      "event_id": "deb5003a-8923-4ac8-9397-9310fd655573",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:22:22.481243+00:00"
+    },
+    {
+      "event_id": "34652e80-2410-4147-a88f-0b96b522e696",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "be53bbd8-318f-4887-835c-cf286fb2c6d8",
+      "occurred_at": "2026-12-09T11:22:21.491951+00:00"
+    },
+    {
+      "event_id": "27ebaf80-1647-4333-8bbc-d330207271a8",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/bDmHvGPWsjLhhTCC0WGVcdO3",
+      "outcome": "revoked",
+      "correlation_id": "68571c6a-d8e7-42fb-ab71-a9bc73398fb3",
+      "occurred_at": "2026-12-09T11:21:10.442071+00:00"
+    },
+    {
+      "event_id": "83cd656f-6e0f-42e0-9a84-9d5804e1b99f",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/1kiSKvXBcyBfHYux2ZCwn4SK",
+      "outcome": "revoked",
+      "correlation_id": "97b677be-3e80-4126-b8e5-94766bfe8e33",
+      "occurred_at": "2026-12-09T11:21:10.442071+00:00"
+    },
+    {
+      "event_id": "12822b55-481b-4c67-a5a2-961ae525a037",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "e3d1e160-5e24-437b-a978-97fba77a9539",
+      "occurred_at": "2026-12-09T11:21:07.774174+00:00"
+    },
+    {
+      "event_id": "faa53123-32e9-4ca7-9b66-3dc490b6fc02",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "67162db8-8a75-4afa-b8ae-43224218013f",
+      "occurred_at": "2026-12-09T11:21:06.757827+00:00"
+    },
+    {
+      "event_id": "07d95902-5d40-420b-9717-fb8b14198693",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "b0881b47-a7da-4eb9-a81e-66666e338de2",
+      "occurred_at": "2026-12-09T11:21:01.273667+00:00"
+    },
+    {
+      "event_id": "d0e1dc44-8b64-43b1-9450-e670777fe9bf",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "1ace1f88-683b-4c91-9f09-64d08f203805",
+      "occurred_at": "2026-12-09T11:20:51.986580+00:00"
+    },
+    {
+      "event_id": "f09f439c-da59-4525-9934-bfc5d57461cc",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "89974aba-066f-4a4a-b8ce-7cb2b72b7c6e",
+      "occurred_at": "2026-12-09T11:20:42.802476+00:00"
+    },
+    {
+      "event_id": "2e6f817e-2952-4c2d-9fb0-621bbea2e4ee",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "26741df0-642c-42fe-8ceb-2379971c2476",
+      "occurred_at": "2026-12-09T11:20:39.233236+00:00"
+    },
+    {
+      "event_id": "78fbf465-fa85-4397-9c08-60b352a0f7f9",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:20:15.102037+00:00"
+    },
+    {
+      "event_id": "77f3455c-fac2-4d86-b2f2-ca57093a1245",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/1mWPAEszSEyndjbqp8wAsWa8",
+      "outcome": "revoked",
+      "correlation_id": "b6133ec6-6ead-4f78-b881-9d4c8e2fd772",
+      "occurred_at": "2026-12-09T11:20:14.918741+00:00"
+    },
+    {
+      "event_id": "e3137249-7ba4-476d-b3bd-9a33508f5aa4",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/BM4O5wdakn48BHw6i1RZq1gV",
+      "outcome": "revoked",
+      "correlation_id": "1ec56fe3-c7f7-480a-85a5-6579cbff9c0a",
+      "occurred_at": "2026-12-09T11:20:14.918741+00:00"
+    },
+    {
+      "event_id": "46cb532d-43f2-40bc-b97e-c16322b05032",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "7b25d20f-f503-4a1e-8089-efb3de538ae7",
+      "occurred_at": "2026-12-09T11:20:12.397429+00:00"
+    },
+    {
+      "event_id": "0c188046-eaf6-4ca9-a8b9-68b2d82625e9",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "99d4c1ea-ff6e-4df5-b561-7835f2057e66",
+      "occurred_at": "2026-12-09T11:20:11.220106+00:00"
+    },
+    {
+      "event_id": "b6d65a8e-5ac9-42d6-a474-cd155afcf065",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "eaf6c122-243e-4258-a10b-10d64e4103c6",
+      "occurred_at": "2026-12-09T11:20:07.749152+00:00"
+    },
+    {
+      "event_id": "ff6f1144-b668-4cb9-820a-ced4fd416c27",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "df435c0a-19db-4ad3-ae3b-8afab5ed3d44",
+      "occurred_at": "2026-12-09T11:19:58.421255+00:00"
+    },
+    {
+      "event_id": "52f0cec5-dcb7-4e36-83e3-530d8295aaf5",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "fce9f6a3-d28e-4988-8b61-8f35e474f474",
+      "occurred_at": "2026-12-09T11:19:49.647869+00:00"
+    },
+    {
+      "event_id": "739afe0e-653c-46fb-b3e6-adb3ac8091f0",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "1c86d8fa-8f41-46f7-ab1b-39cbc2414af7",
+      "occurred_at": "2026-12-09T11:19:46.209449+00:00"
+    },
+    {
+      "event_id": "d78ef11e-04f8-42dc-97f2-9befc9af110e",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/GAUPzlxVqfkgxdIHxFeahGB3",
+      "outcome": "revoked",
+      "correlation_id": "a99c665b-3682-4391-bdb0-679bda75839c",
+      "occurred_at": "2026-12-09T11:19:31.067903+00:00"
+    },
+    {
+      "event_id": "25699814-315f-4a48-b04f-7329616116fb",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/acXag0RuKvBgV39lNeRkqDJb",
+      "outcome": "revoked",
+      "correlation_id": "cccb6773-c304-4f14-bf35-2fa79a6837af",
+      "occurred_at": "2026-12-09T11:19:31.067903+00:00"
+    },
+    {
+      "event_id": "9a823231-9ee5-49c8-afb7-ffc50a2190fe",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "85d9e28b-1dc4-43f2-a5a9-f2716d9e8180",
+      "occurred_at": "2026-12-09T11:19:27.996772+00:00"
+    },
+    {
+      "event_id": "96060b31-4084-4ff1-a618-84384f0b2765",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "fc41b602-9d06-4169-ba5e-c21aaa13d02b",
+      "occurred_at": "2026-12-09T11:19:26.935757+00:00"
+    },
+    {
+      "event_id": "26752012-2cee-4253-9a6d-0e37d3f94500",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "a0999e98-dd05-4c97-aaab-e88136ec94b8",
+      "occurred_at": "2026-12-09T11:19:21.769331+00:00"
+    },
+    {
+      "event_id": "8bac81f5-f176-4878-bf4a-af8a68fc2c8b",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "ff61c9fb-a593-4c1e-a995-3ff88c62a4bb",
+      "occurred_at": "2026-12-09T11:19:12.752506+00:00"
+    },
+    {
+      "event_id": "f782b136-520e-4fbb-abe9-7530b5f45cb1",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "defc6cfb-5082-4b1b-ab3c-30bc92f338cf",
+      "occurred_at": "2026-12-09T11:19:04.144377+00:00"
+    },
+    {
+      "event_id": "ff10f740-eb4d-4b27-a364-f54d4b18174c",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "3efdbf89-4191-434f-a0be-9adbef300849",
+      "occurred_at": "2026-12-09T11:19:00.486208+00:00"
+    },
+    {
+      "event_id": "3f241c76-19f9-4ed7-b047-2978a41913f2",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/7alz7o2mKxYEp71WVUK5ZRpN",
+      "outcome": "revoked",
+      "correlation_id": "4f44ec77-b3d9-44b4-a6ff-bea8edbdcb9e",
+      "occurred_at": "2026-12-09T11:18:35.980549+00:00"
+    },
+    {
+      "event_id": "b1df77c3-70a0-4e49-aac5-7e57276a1baa",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/yl2Rv6fMaeTn0YC3zRlpfpEf",
+      "outcome": "revoked",
+      "correlation_id": "fef8ce83-ce42-4af8-96cd-1ace89904855",
+      "occurred_at": "2026-12-09T11:18:35.980549+00:00"
+    },
+    {
+      "event_id": "8d3e7735-7456-42e5-b65d-89847e27335d",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "a316eb9e-34ee-48c5-9e56-a30ba7484e8a",
+      "occurred_at": "2026-12-09T11:18:33.055842+00:00"
+    },
+    {
+      "event_id": "d007acda-c084-4750-804b-92a9b710f88c",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "3abc9cb7-61f5-453d-b464-e658270e8e8f",
+      "occurred_at": "2026-12-09T11:18:31.782226+00:00"
+    },
+    {
+      "event_id": "79972fbf-e04c-498a-8c80-c5b298921645",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "26d4cf49-1579-4c75-9680-46678d389efd",
+      "occurred_at": "2026-12-09T11:18:25.933511+00:00"
+    },
+    {
+      "event_id": "2ef22f72-4d4f-4e3b-a855-46c105129191",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "3c987c18-7b64-4a84-a188-7745db6764da",
+      "occurred_at": "2026-12-09T11:18:16.221286+00:00"
+    },
+    {
+      "event_id": "b7d15b1e-4cd8-4e3d-ab31-8e8ac0ac4fd1",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:18:14.302832+00:00"
+    },
+    {
+      "event_id": "24287604-5ad4-474e-8a98-7441635e7943",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "b7da05e9-b9bf-49bb-8c50-2aff4c58c16c",
+      "occurred_at": "2026-12-09T11:18:07.145497+00:00"
+    },
+    {
+      "event_id": "1e9f1a54-a858-4846-925c-83fd10be6582",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "0adc6781-e598-4011-bd7e-61fceaa87a4b",
+      "occurred_at": "2026-12-09T11:18:02.341874+00:00"
+    },
+    {
+      "event_id": "cf4bf322-7c61-4254-8cd9-3633f552c5b7",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/fGIXe9WwGshfI1B1Yc0moaCX",
+      "outcome": "revoked",
+      "correlation_id": "948a4c9d-8415-48db-adfe-c07a5f18aa6c",
+      "occurred_at": "2026-12-09T11:17:45.261336+00:00"
+    },
+    {
+      "event_id": "61621b99-0b7a-4f32-b6f8-8e429c9dbf98",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/KSsBaTXMXytReqiSsB5DnY0k",
+      "outcome": "revoked",
+      "correlation_id": "3e9d7b94-ea51-48bf-b5fb-e84cbf5b12e0",
+      "occurred_at": "2026-12-09T11:17:45.261336+00:00"
+    },
+    {
+      "event_id": "d4288e3c-e330-4be3-8bec-3c0c50c659f7",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "4687ad0c-c214-4508-9f54-dd9dad9fab8d",
+      "occurred_at": "2026-12-09T11:17:42.096112+00:00"
+    },
+    {
+      "event_id": "99bdbfdb-d15b-400f-a33b-7b759cab87ec",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "053e5335-88f8-439b-8142-73c88a2a2fc2",
+      "occurred_at": "2026-12-09T11:17:41.122549+00:00"
+    },
+    {
+      "event_id": "6124dd4a-cc50-4813-a149-08d571c87d7e",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "e5335d29-c951-476f-b750-9ca24bdf1d80",
+      "occurred_at": "2026-12-09T11:17:35.922952+00:00"
+    },
+    {
+      "event_id": "92fb9dae-6b31-4cda-93cc-4d195db67ed2",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "0cfceb6b-e6b3-4f72-b151-9fdca774f904",
+      "occurred_at": "2026-12-09T11:17:27.018384+00:00"
+    },
+    {
+      "event_id": "c0966d14-5ac4-4015-89e0-4486397e4915",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "e832e982-1e51-41a5-ba51-fa35ad0a5e2a",
+      "occurred_at": "2026-12-09T11:17:18.034577+00:00"
+    },
+    {
+      "event_id": "156f552d-c605-45a7-b6fb-479044c6eeca",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "d024788e-cae5-4986-95e9-4eb47abc42fb",
+      "occurred_at": "2026-12-09T11:17:14.535185+00:00"
+    },
+    {
+      "event_id": "351723d8-a870-49a1-9a5a-8a8472954ccd",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "ab0ab064-6af9-4ba4-b1d1-921b0d1c5850",
+      "occurred_at": "2026-12-09T11:16:26.839302+00:00"
+    },
+    {
+      "event_id": "1e6e85c1-3b33-46cd-893a-9b70d8955668",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "f8d62f9c-835c-4042-8a23-701ceb569f59",
+      "occurred_at": "2026-12-09T11:16:17.891510+00:00"
+    },
+    {
+      "event_id": "38483af1-b740-49d9-9c7f-b53dbba008f2",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:16:13.483534+00:00"
+    },
+    {
+      "event_id": "2f1f249d-eb96-4f18-9003-395c3968dc49",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "5657f5f1-c7ac-4bb9-833c-a0a8b427011e",
+      "occurred_at": "2026-12-09T11:16:09.208056+00:00"
+    },
+    {
+      "event_id": "2264ed5b-55ea-42ad-a21d-0d93a2fada0d",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "0f54c124-5c8f-4afb-b386-cb291e2bb2d1",
+      "occurred_at": "2026-12-09T11:16:05.388335+00:00"
+    },
+    {
+      "event_id": "5f9e0ab5-d7ae-4117-8759-40300ed66565",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/9IiQEuPJGYdTbHOY8m0q93w4",
+      "outcome": "revoked",
+      "correlation_id": "1133ca93-866e-4b29-8a52-24b94081ff10",
+      "occurred_at": "2026-12-09T11:15:36.830030+00:00"
+    },
+    {
+      "event_id": "a9d68390-578b-4f23-a460-47b6e3a4a02d",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/REQUcgXiiORa1Wcz3BMddm6O",
+      "outcome": "revoked",
+      "correlation_id": "16993c23-4afd-480b-a9a6-83fdbd80499c",
+      "occurred_at": "2026-12-09T11:15:36.830030+00:00"
+    },
+    {
+      "event_id": "a7516c9c-01ff-495b-a2f7-8af08168a21b",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "42391be1-759c-483e-aa07-743ccd5bfdb4",
+      "occurred_at": "2026-12-09T11:15:32.202876+00:00"
+    },
+    {
+      "event_id": "f3eca896-7072-4e1d-ac90-e4080da72ec3",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "433b77fa-e9e3-4010-a05d-0cc159b71a45",
+      "occurred_at": "2026-12-09T11:15:30.035893+00:00"
+    },
+    {
+      "event_id": "e0cb06e3-fb6d-4065-a48d-e27708da27ea",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "abcfffd8-bafc-4c34-a168-9cfb1e91d66b",
+      "occurred_at": "2026-12-09T11:15:23.015816+00:00"
+    },
+    {
+      "event_id": "d806478e-2f0d-4468-9e75-25d68c3666ed",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "f95782ed-c61b-4ef5-b15d-7df0fd58ffd1",
+      "occurred_at": "2026-12-09T11:15:07.888281+00:00"
+    },
+    {
+      "event_id": "73238114-62ea-4da9-9645-32e1a0b3b9aa",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "df9f9063-8d25-457a-84c2-6a261173aaca",
+      "occurred_at": "2026-12-09T11:14:59.140567+00:00"
+    },
+    {
+      "event_id": "4eca5dfa-7976-4114-ab13-425f3a9667b1",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "142e1dcc-e006-46a3-8210-93d433defb12",
+      "occurred_at": "2026-12-09T11:14:51.093643+00:00"
+    },
+    {
+      "event_id": "815d5fa9-3d83-4ea8-8c80-9e75296d26a8",
+      "actor": "iga-reconcile-scheduler",
+      "action": "reconciliation.run",
+      "target": "samba-ad",
+      "outcome": "success",
+      "correlation_id": "system",
+      "occurred_at": "2026-12-09T11:14:12.704027+00:00"
+    },
+    {
+      "event_id": "231e8510-7def-4709-821a-20625bda03ad",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/pxtRgYijNno8sewmz7uUW6Xa",
+      "outcome": "revoked",
+      "correlation_id": "76367430-ed10-4323-9ca7-8c3b2eadc0e0",
+      "occurred_at": "2026-12-09T11:14:02.880551+00:00"
+    },
+    {
+      "event_id": "8cdee70f-ea00-4286-9d24-ba849fcbc720",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/newwc56hrsP16LusxDXUFwOF",
+      "outcome": "revoked",
+      "correlation_id": "7557c8b4-a446-40b8-9f85-158efeccb91b",
+      "occurred_at": "2026-12-09T11:14:02.880551+00:00"
+    },
+    {
+      "event_id": "53a64022-e8b0-41e8-b166-d339d7a80b4a",
+      "actor": "lease-reconciler",
+      "action": "openbao.lease_reconciled",
+      "target": "database/creds/finance-readonly/xwu2Bn2JBqjecVSJAc2OwCZP",
+      "outcome": "revoked",
+      "correlation_id": "d5739e76-a0c7-47c3-9fe2-51962222cd80",
+      "occurred_at": "2026-12-09T11:14:02.880551+00:00"
+    },
+    {
+      "event_id": "a7d1469f-3c6a-4c69-b57b-c41df1d5b41a",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "218580e4-70f7-420f-b643-89f348d19a79",
+      "occurred_at": "2026-12-09T11:13:59.393073+00:00"
+    },
+    {
+      "event_id": "43e9251c-cbca-4a77-9078-beb7d7fb813a",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "86826596-4598-47f1-820f-4ffe26a1f2e8",
+      "occurred_at": "2026-12-09T11:13:58.214612+00:00"
+    },
+    {
+      "event_id": "826f718b-ac94-48c7-875f-0014d772ee80",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "9dbccc1e-a31e-4b27-ac92-aa5d3c30a962",
+      "occurred_at": "2026-12-09T11:13:52.633495+00:00"
+    },
+    {
+      "event_id": "45703dd0-279f-4686-9b17-c161d9bc173e",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "ec8b4f59-c576-43a2-a7da-30dfd1a158e4",
+      "occurred_at": "2026-12-09T11:13:42.304221+00:00"
+    },
+    {
+      "event_id": "cb1cb8ad-7cc8-4072-9cc9-ab283572b961",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "bad97b3f-8d11-48d9-9dd5-ff6fad90d8e4",
+      "occurred_at": "2026-12-09T11:13:31.153833+00:00"
+    },
+    {
+      "event_id": "f6d370f0-996a-4ee6-bcae-57ad21418634",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "8ccf4ff8-35f5-4d57-9fd8-0f9b3c609758",
+      "occurred_at": "2026-12-09T11:13:26.664810+00:00"
+    },
+    {
+      "event_id": "ff80b1f4-fe11-40e3-bb6b-701f7d19c945",
+      "actor": "EMP-0006",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "82fd3c88-af13-44d2-afe7-14f925f384b2",
+      "occurred_at": "2026-12-09T11:12:48.167599+00:00"
+    },
+    {
+      "event_id": "5db8b393-b8e2-4cf9-80b0-adfba2390c6d",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "e60c2568-9f09-4691-b702-ce55c9032a48",
+      "occurred_at": "2026-12-09T11:12:40.799740+00:00"
+    },
+    {
+      "event_id": "834c44f2-b306-42c0-9d9b-6befc308480d",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "f34b6723-201c-4e09-b068-30fbb1321b8a",
+      "occurred_at": "2026-12-09T11:12:29.202786+00:00"
+    },
+    {
+      "event_id": "c738f62d-fa76-49e5-929f-138359c92381",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "0e40d73f-c1f1-4a34-b88a-f19a98506317",
+      "occurred_at": "2026-12-09T11:12:19.377793+00:00"
+    },
+    {
+      "event_id": "22837e62-432d-4872-9c53-c6de92bbc557",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "35b1c55f-f2b6-4e26-8ea3-cca7c49a4939",
+      "occurred_at": "2026-12-09T11:12:15.155012+00:00"
+    },
+    {
+      "event_id": "95165baa-4eb2-4a6a-898a-6c4488e42e3e",
+      "actor": "pam-admin",
+      "action": "vault.secret_rotated",
+      "target": "linux-app-01",
+      "outcome": "success",
+      "correlation_id": "a2e087b1-5fc0-4b7b-83eb-472cef877987",
+      "occurred_at": "2026-12-09T11:10:15.112458+00:00"
+    },
+    {
+      "event_id": "23fff366-ea35-44b1-9cd2-1cda5c081627",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "0c1a8c2d-c958-4b76-af2f-eb5e943c91b8",
+      "occurred_at": "2026-12-09T11:10:04.522590+00:00"
+    },
+    {
+      "event_id": "22180040-c29f-4689-ac80-b50c5d80e110",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "a155b801-c0bf-4bbd-963b-deb87cae48c8",
+      "occurred_at": "2026-12-09T11:09:55.664812+00:00"
+    },
+    {
+      "event_id": "dc3c75e3-5034-4bf9-9802-1989d21508a3",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "e6b40cf0-cee2-45bf-87c5-47368a3cff8e",
+      "occurred_at": "2026-12-09T11:09:52.251172+00:00"
+    },
+    {
+      "event_id": "90803a2b-e0a6-4d21-b260-5d89c1cb7f6b",
+      "actor": "jit-expiry-worker",
+      "action": "pam.jit_expired",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "aeff8f2b-f3c1-478d-84e7-5b4900176ec3",
+      "occurred_at": "2026-12-09T11:09:06.440362+00:00"
+    },
+    {
+      "event_id": "f4162870-7dff-4eb2-be18-be79ed9c38e5",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "e7e6a0cc-dcd7-430e-a56b-4b9d9f5ad237",
+      "occurred_at": "2026-12-09T11:08:53.898869+00:00"
+    },
+    {
+      "event_id": "4d73ad49-2dcc-4d70-974b-7a5adad54541",
+      "actor": "glpi-validation-sync",
+      "action": "pam.glpi_jit_granted",
+      "target": "EMP-0001:linux-web-01",
+      "outcome": "success",
+      "correlation_id": "bcc5be66-e038-428d-ac7d-9e18dc708701",
+      "occurred_at": "2026-12-09T11:08:53.898869+00:00"
+    },
+    {
+      "event_id": "edac59b2-59a5-4a3f-9458-73af64da3fcd",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "d499ced1-c73d-415f-a6f3-9ff813aa3d8a",
+      "occurred_at": "2026-12-09T11:08:42.538089+00:00"
+    },
+    {
+      "event_id": "9f0fdb43-b66b-4039-9a14-21f9d8633ec7",
+      "actor": "EMP-0001",
+      "action": "pam.jit_requested",
+      "target": "linux-web-01",
+      "outcome": "success",
+      "correlation_id": "efe48cd1-ef94-4729-bbcc-28aa2d1ce70c",
+      "occurred_at": "2026-12-09T11:07:18.901711+00:00"
+    },
+    {
+      "event_id": "5be98089-168a-47fe-8ac2-536baffbdd7e",
+      "actor": "e2e-runner",
+      "action": "lifecycle.leaver",
+      "target": "EMP-9209",
+      "outcome": "success",
+      "correlation_id": "28b4c91d-05da-4f93-8a2d-a552262e60b6",
+      "occurred_at": "2026-12-09T09:07:17.817944+00:00"
+    },
+    {
+      "event_id": "20038788-f4f7-4703-bcc3-f24c45e15724",
+      "actor": "identity360-leaver-webhook",
+      "action": "pam.employee_offboard_revoked",
+      "target": "EMP-9209",
+      "outcome": "success",
+      "correlation_id": "380e150d-1912-4b7a-9c55-8a0f7773eedf",
+      "occurred_at": "2026-12-09T09:07:15.496073+00:00"
+    },
+    {
+      "event_id": "addda42e-8b46-4b0c-9af3-92c775e710a2",
+      "actor": "e2e-runner",
+      "action": "provisioning.leaver",
+      "target": "EMP-9209",
+      "outcome": "success",
+      "correlation_id": "e2556f26-7530-46b9-abc3-a5cb243c5b52",
+      "occurred_at": "2026-12-09T09:07:11.253198+00:00"
+    },
+    {
+      "event_id": "17956675-2cdc-4d30-badb-1a47e1418f5d",
+      "actor": "EMP-9209",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "8ff45dd1-cd97-4853-b29a-2116e692daca",
+      "occurred_at": "2026-12-09T09:07:05.961619+00:00"
+    },
+    {
+      "event_id": "949b8550-63c4-483f-80b7-59a859f36327",
+      "actor": "EMP-0002",
+      "action": "pam.jit_granted",
+      "target": "EMP-9209:postgres-finance",
+      "outcome": "success",
+      "correlation_id": "3e1aa3ee-de45-48b5-8db6-a09adf2c465c",
+      "occurred_at": "2026-12-09T09:07:05.238946+00:00"
+    },
+    {
+      "event_id": "45475234-858a-4e40-a360-78be231a7668",
+      "actor": "EMP-9209",
+      "action": "pam.jit_requested",
+      "target": "postgres-finance",
+      "outcome": "success",
+      "correlation_id": "8d7c8db2-b680-4297-99b5-ebb11b021fdd",
+      "occurred_at": "2026-12-09T09:07:02.260082+00:00"
+    },
+    {
+      "event_id": "c5610a77-8414-47e7-ac75-59261e4335d9",
+      "actor": "e2e-runner",
+      "action": "lifecycle.joiner",
+      "target": "EMP-9209",
+      "outcome": "success",
+      "correlation_id": "5e9facee-3390-4e2d-9959-f1bb2769d999",
+      "occurred_at": "2026-12-09T09:06:57.065282+00:00"
+    },
+    {
+      "event_id": "44588098-953e-4b92-b4d5-942419a4cd52",
+      "actor": "e2e-runner",
+      "action": "provisioning.joiner",
+      "target": "EMP-9209",
+      "outcome": "success",
+      "correlation_id": "a00fbc39-4c7e-462a-8aad-e0cfa3e5ffa9",
+      "occurred_at": "2026-12-09T09:06:53.424759+00:00"
+    },
+    {
+      "event_id": "c3c737b1-59c6-41bd-9e5c-a746c189c950",
+      "actor": "e2e-runner",
+      "action": "employees.seed",
+      "target": "dataset:500",
+      "outcome": "success",
+      "correlation_id": "66d07e69-0d11-4263-bcb0-bed7c4c55771",
+      "occurred_at": "2026-12-09T09:06:49.939083+00:00"
+    },
+    {
+      "event_id": "aae65d0c-f509-49b8-b63d-461f5278dc88",
+      "actor": "e2e-runner",
+      "action": "lifecycle.leaver",
+      "target": "EMP-9924",
+      "outcome": "success",
+      "correlation_id": "017bc077-0c16-4ea8-9f10-d4e20084aa54",
+      "occurred_at": "2026-12-09T09:02:33.341698+00:00"
+    },
+    {
+      "event_id": "f18195df-025c-44b8-8dc9-369d915d5cf7",
+      "actor": "identity360-leaver-webhook",
+      "action": "pam.employee_offboard_revoked",
+      "target": "EMP-9924",
+      "outcome": "success",
+      "correlation_id": "715e91d4-9bca-4100-b26c-c33f01ce61ad",
+      "occurred_at": "2026-12-09T09:02:30.996847+00:00"
+    },
+    {
+      "event_id": "f0ca28ec-8eb6-4b60-8958-f00c0abdf2af",
+      "actor": "e2e-runner",
+      "action": "provisioning.leaver",
+      "target": "EMP-9924",
+      "outcome": "success",
+      "correlation_id": "d64fac5f-e29a-451e-87ef-5aa561e6e303",
+      "occurred_at": "2026-12-09T09:02:26.106527+00:00"
+    },
+    {
+      "event_id": "e5019447-878b-43bd-b5b3-19bf07c19933",
+      "actor": "EMP-9924",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "4d5956f6-7716-47f5-8b7e-b4b0e3a60786",
+      "occurred_at": "2026-12-09T09:02:20.811815+00:00"
+    },
+    {
+      "event_id": "c25daf67-89d2-4b4e-83bc-e106e232907b",
+      "actor": "EMP-0002",
+      "action": "pam.jit_granted",
+      "target": "EMP-9924:postgres-finance",
+      "outcome": "success",
+      "correlation_id": "06afda08-813b-4032-8b15-dd629bfb286c",
+      "occurred_at": "2026-12-09T09:02:20.161420+00:00"
+    },
+    {
+      "event_id": "939642c3-8db1-4229-a6ce-65279b348a5d",
+      "actor": "EMP-9924",
+      "action": "pam.jit_requested",
+      "target": "postgres-finance",
+      "outcome": "success",
+      "correlation_id": "1dda03a1-9739-456b-9a57-1b686d7aeddd",
+      "occurred_at": "2026-12-09T09:02:16.717336+00:00"
+    },
+    {
+      "event_id": "434a8c4d-18fc-4737-a1ba-0fa85fb13615",
+      "actor": "e2e-runner",
+      "action": "lifecycle.joiner",
+      "target": "EMP-9924",
+      "outcome": "success",
+      "correlation_id": "40ad7df8-0ea6-4e97-8057-dceaa3a9d6cf",
+      "occurred_at": "2026-12-09T09:02:11.174607+00:00"
+    },
+    {
+      "event_id": "90eabe2a-b90b-4e72-a7c5-c855d4b827f7",
+      "actor": "e2e-runner",
+      "action": "provisioning.joiner",
+      "target": "EMP-9924",
+      "outcome": "success",
+      "correlation_id": "a9f5628a-0983-4197-8eb6-3ef7948c0d7a",
+      "occurred_at": "2026-12-09T09:02:07.956946+00:00"
+    },
+    {
+      "event_id": "4f76342d-3b48-445c-8899-3bcad2e8b872",
+      "actor": "e2e-runner",
+      "action": "employees.seed",
+      "target": "dataset:500",
+      "outcome": "success",
+      "correlation_id": "d8a80442-8e8a-47d6-b585-97c9aabc14fb",
+      "occurred_at": "2026-12-09T09:02:04.314860+00:00"
+    },
+    {
+      "event_id": "fe20b5de-baa1-430c-b333-6127cf37e5d7",
+      "actor": "e2e-runner",
+      "action": "lifecycle.leaver",
+      "target": "EMP-9818",
+      "outcome": "success",
+      "correlation_id": "4f08d437-085f-4c4a-9366-aea3012534aa",
+      "occurred_at": "2026-12-09T09:00:47.276169+00:00"
+    },
+    {
+      "event_id": "9a73d51c-7374-49f5-9a8a-34a3adc95728",
+      "actor": "identity360-leaver-webhook",
+      "action": "pam.employee_offboard_revoked",
+      "target": "EMP-9818",
+      "outcome": "success",
+      "correlation_id": "e16a9c04-ba5c-4286-b8d3-5923e725e232",
+      "occurred_at": "2026-12-09T09:00:44.976536+00:00"
+    },
+    {
+      "event_id": "d80a3878-1bf6-4d02-bc33-858f5eed7f5a",
+      "actor": "e2e-runner",
+      "action": "provisioning.leaver",
+      "target": "EMP-9818",
+      "outcome": "success",
+      "correlation_id": "27bccd56-666a-4617-a891-70b6de037198",
+      "occurred_at": "2026-12-09T09:00:40.749261+00:00"
+    },
+    {
+      "event_id": "f5157a27-93f4-46b6-89b0-de2d88f04bb4",
+      "actor": "EMP-9818",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "e5541ce1-121e-47d7-8fe2-7aa84f8f0a26",
+      "occurred_at": "2026-12-09T09:00:35.580838+00:00"
+    },
+    {
+      "event_id": "759bdf6a-b6d4-4111-99a1-b8fac8638f00",
+      "actor": "EMP-0002",
+      "action": "pam.jit_granted",
+      "target": "EMP-9818:postgres-finance",
+      "outcome": "success",
+      "correlation_id": "9d77f341-b4d8-4a5c-b55d-96590d1b7429",
+      "occurred_at": "2026-12-09T09:00:34.805591+00:00"
+    },
+    {
+      "event_id": "1d442936-3edb-4604-a234-b653c37d0fa6",
+      "actor": "EMP-9818",
+      "action": "pam.jit_requested",
+      "target": "postgres-finance",
+      "outcome": "success",
+      "correlation_id": "ca04d063-79ec-4649-b405-58126d0b1b69",
+      "occurred_at": "2026-12-09T09:00:31.891512+00:00"
+    },
+    {
+      "event_id": "45140b0f-ada4-4905-a193-80c40e8483ef",
+      "actor": "e2e-runner",
+      "action": "lifecycle.joiner",
+      "target": "EMP-9818",
+      "outcome": "success",
+      "correlation_id": "36840c2c-f251-431d-a150-f2fccb8ad06b",
+      "occurred_at": "2026-12-09T09:00:26.431334+00:00"
+    },
+    {
+      "event_id": "0b9bd480-901d-4570-a445-aef424fc0849",
+      "actor": "e2e-runner",
+      "action": "provisioning.joiner",
+      "target": "EMP-9818",
+      "outcome": "success",
+      "correlation_id": "8811063e-d046-454f-93f6-ba07036f982c",
+      "occurred_at": "2026-12-09T09:00:22.761601+00:00"
+    },
+    {
+      "event_id": "8425ea59-ba47-49d5-beee-72939612c6d6",
+      "actor": "e2e-runner",
+      "action": "employees.seed",
+      "target": "dataset:500",
+      "outcome": "success",
+      "correlation_id": "a09a4860-7601-4855-b8f4-9416c1c87dbb",
+      "occurred_at": "2026-12-09T09:00:18.948693+00:00"
+    },
+    {
+      "event_id": "288a2533-461d-403a-946d-193e45d5cc63",
+      "actor": "e2e-runner",
+      "action": "lifecycle.leaver",
+      "target": "EMP-9694",
+      "outcome": "success",
+      "correlation_id": "d3ed60f7-d025-4e04-b937-febd56254493",
+      "occurred_at": "2026-12-09T08:58:40.861534+00:00"
+    },
+    {
+      "event_id": "8a1ed88a-a81c-41dc-bc1f-f62450d18cd9",
+      "actor": "identity360-leaver-webhook",
+      "action": "pam.employee_offboard_revoked",
+      "target": "EMP-9694",
+      "outcome": "success",
+      "correlation_id": "66479738-b19f-42b4-a64b-89800bea0fa3",
+      "occurred_at": "2026-12-09T08:58:38.579681+00:00"
+    },
+    {
+      "event_id": "9ab2ee56-ed8e-4df1-b875-8b4c7fb2f4ae",
+      "actor": "e2e-runner",
+      "action": "provisioning.leaver",
+      "target": "EMP-9694",
+      "outcome": "success",
+      "correlation_id": "cba2ddd7-342a-4186-a4bb-4e3d6cfb0b05",
+      "occurred_at": "2026-12-09T08:58:34.518601+00:00"
+    },
+    {
+      "event_id": "7f704db3-1e4d-4063-b3b4-9664966dc75c",
+      "actor": "EMP-9694",
+      "action": "openbao.dynamic_db_issued",
+      "target": "postgres-finance:finance-readonly",
+      "outcome": "success",
+      "correlation_id": "db54f402-e8fa-4f02-9df0-aed4a3221e87",
+      "occurred_at": "2026-12-09T08:58:29.454700+00:00"
+    },
+    {
+      "event_id": "9aaa4ae1-30e9-4ea0-9e4d-21e10a3bb347",
+      "actor": "EMP-0002",
+      "action": "pam.jit_granted",
+      "target": "EMP-9694:postgres-finance",
+      "outcome": "success",
+      "correlation_id": "5a320d68-4853-4e92-a651-92d59cc13223",
+      "occurred_at": "2026-12-09T08:58:28.866928+00:00"
+    },
+    {
+      "event_id": "557dbb38-e916-4606-88cc-acad25b24753",
+      "actor": "EMP-9694",
+      "action": "pam.jit_requested",
+      "target": "postgres-finance",
+      "outcome": "success",
+      "correlation_id": "1fdf7abf-d3dd-41e5-b072-764973307303",
+      "occurred_at": "2026-12-09T08:58:26.016266+00:00"
+    },
+    {
+      "event_id": "9cf13721-7d73-4249-8332-185a1e4fa3e5",
+      "actor": "e2e-runner",
+      "action": "lifecycle.joiner",
+      "target": "EMP-9694",
+      "outcome": "success",
+      "correlation_id": "96006b17-1766-4cc7-acd8-9d4bb6f3b42c",
+      "occurred_at": "2026-12-09T08:58:21.103438+00:00"
+    },
+    {
+      "event_id": "812e970f-d397-4ed7-be09-2a2825513aa2",
+      "actor": "e2e-runner",
+      "action": "provisioning.joiner",
+      "target": "EMP-9694",
+      "outcome": "success",
+      "correlation_id": "6b413c59-a919-4e98-819a-be500d9fda13",
+      "occurred_at": "2026-12-09T08:58:17.501351+00:00"
+    },
+    {
+      "event_id": "444ce56f-dc3e-45c3-8ba2-c00d6f69d119",
+      "actor": "e2e-runner",
+      "action": "employees.seed",
+      "target": "dataset:500",
+      "outcome": "success",
+      "correlation_id": "06a97910-33b9-4de6-a3b7-48ab40f1c8df",
+      "occurred_at": "2026-12-09T08:58:14.262576+00:00"
+    },
+    {
+      "event_id": "ed75a746-7ba1-4235-a7c8-1b9e95c73bea",
+      "actor": "e2e-runner",
+      "action": "lifecycle.joiner",
+      "target": "EMP-9616",
+      "outcome": "success",
+      "correlation_id": "0b27a58a-2168-42b7-b4c0-69866726faa7",
+      "occurred_at": "2026-12-09T08:57:03.026360+00:00"
+    },
+    {
+      "event_id": "103e3871-4082-489b-a1e2-4799a8194530",
+      "actor": "e2e-runner",
+      "action": "provisioning.joiner",
+      "target": "EMP-9616",
+      "outcome": "success",
+      "correlation_id": "89b869ef-7f52-400e-b8f4-eb37c77c08c4",
+      "occurred_at": "2026-12-09T08:56:59.409620+00:00"
+    },
+    {
+      "event_id": "2933bc91-bcbc-453b-89e3-49b91821ba1e",
+      "actor": "e2e-runner",
+      "action": "employees.seed",
+      "target": "dataset:500",
+      "outcome": "success",
+      "correlation_id": "41e77b39-4b09-4c27-89bb-7aefe6f12b34",
+      "occurred_at": "2026-12-09T08:56:55.609470+00:00"
+    }
+  ]
+}

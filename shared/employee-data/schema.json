@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NexoraEmployeeRecord",
+  "type": "object",
+  "required": [
+    "employee_id",
+    "username",
+    "name",
+    "first_name",
+    "last_name",
+    "email",
+    "department",
+    "designation",
+    "manager",
+    "employment_type",
+    "joining_date",
+    "termination_date",
+    "assigned_roles",
+    "account_status",
+    "location"
+  ],
+  "properties": {
+    "employee_id": { "type": "string", "pattern": "^EMP-[0-9]{4}$" },
+    "username": { "type": "string", "minLength": 3 },
+    "name": { "type": "string", "minLength": 2 },
+    "first_name": { "type": "string" },
+    "last_name": { "type": "string" },
+    "email": { "type": "string", "format": "email" },
+    "department": { "type": "string", "enum": ["IT", "Finance", "HR", "Sales", "Operations"] },
+    "designation": { "type": "string" },
+    "manager": { "type": ["string", "null"] },
+    "manager_id": { "type": ["string", "null"] },
+    "employment_type": { "type": "string", "enum": ["Full-Time", "Contractor", "Intern"] },
+    "joining_date": { "type": "string", "format": "date" },
+    "termination_date": { "type": ["string", "null"], "format": "date" },
+    "assigned_roles": { "type": "array", "items": { "type": "string" } },
+    "account_status": { "type": "string", "enum": ["active", "terminated", "dormant", "suspended", "pending"] },
+    "location": { "type": "string" },
+    "mfa_enrolled": { "type": "boolean" },
+    "last_login_at": { "type": ["string", "null"] },
+    "contractor_expiry": { "type": ["string", "null"] }
+  }
+}
