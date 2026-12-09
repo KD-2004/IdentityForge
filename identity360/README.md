@@ -54,16 +54,19 @@
 ## Live Demonstration Video
 
 <p align="center">
-  <a href="https://github.com/KD-2004/Identity360/releases/tag/v1.0.0">
-    <img src="./docs/assets/thumbnails/identity360-demo-thumb.png" alt="Watch Identity360 IGA Demo Video" width="80%" />
+  <a href="https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4">
+    <img src="./docs/assets/thumbnails/identity360-demo-thumb.png" alt="Play Identity360 IGA Demo Video" width="80%" />
   </a>
 </p>
 <p align="center">
-  <img src="./docs/assets/thumbnails/identity360-preview.gif" alt="Identity360 Preview" width="68%" />
+  <a href="https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4">
+    <img src="./docs/assets/thumbnails/identity360-preview.gif" alt="Identity360 Preview" width="68%" />
+  </a>
 </p>
 
-- **Full IGA Walkthrough MP4 (`identity360-iga-demo.mp4` — `4m 09s`, `13.57 MB`, narrated `1920×1080`):** [**Download from Release `v1.0.0`**](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4)
-- **Recruiter Highlight MP4 (`identity360-highlight.mp4` — `53.5s`, `2.60 MB`, narrated):** [**Download from Release `v1.0.0`**](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-highlight.mp4)
+- **Full IGA Walkthrough MP4 (`identity360-iga-demo.mp4` — `4m 09s`, `13.57 MB`, narrated `1920×1080`):** [**Play / Download from Release `v1.0.0`**](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4)
+- **Recruiter Highlight MP4 (`identity360-highlight.mp4` — `53.5s`, `2.60 MB`, narrated):** [**Play / Download from Release `v1.0.0`**](https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-highlight.mp4)
+- **Complete Ecosystem Video Gallery (All 4 Projects):** [**Watch on Master Repository (`KD-2004/IdentityForge`)**](https://github.com/KD-2004/IdentityForge#live-demonstration-videos)
 
 ---
 

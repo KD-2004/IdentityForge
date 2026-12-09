@@ -51,16 +51,19 @@
 ## Live Demonstration Video
 
 <p align="center">
-  <a href="https://github.com/KD-2004/ZeroTrust-IAM/releases/tag/v1.0.0">
-    <img src="./docs/assets/thumbnails/zerotrust-iam-demo-thumb.png" alt="Watch ZeroTrust IAM Demo Video" width="80%" />
+  <a href="https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-demo.mp4">
+    <img src="./docs/assets/thumbnails/zerotrust-iam-demo-thumb.png" alt="Play ZeroTrust IAM Demo Video" width="80%" />
   </a>
 </p>
 <p align="center">
-  <img src="./docs/assets/thumbnails/zerotrust-iam-preview.gif" alt="ZeroTrust IAM Preview" width="68%" />
+  <a href="https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-demo.mp4">
+    <img src="./docs/assets/thumbnails/zerotrust-iam-preview.gif" alt="ZeroTrust IAM Preview" width="68%" />
+  </a>
 </p>
 
-- **Full ZeroTrust IAM Walkthrough MP4 (`zerotrust-iam-demo.mp4` — `4m 13s`, `12.03 MB`, narrated `1920×1080`):** [**Download from Release `v1.0.0`**](https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-demo.mp4)
-- **Recruiter Highlight MP4 (`zerotrust-iam-highlight.mp4` — `57.1s`, `3.26 MB`, narrated):** [**Download from Release `v1.0.0`**](https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-highlight.mp4)
+- **Full ZeroTrust IAM Walkthrough MP4 (`zerotrust-iam-demo.mp4` — `4m 13s`, `12.03 MB`, narrated `1920×1080`):** [**Play / Download from Release `v1.0.0`**](https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-demo.mp4)
+- **Recruiter Highlight MP4 (`zerotrust-iam-highlight.mp4` — `57.1s`, `3.26 MB`, narrated):** [**Play / Download from Release `v1.0.0`**](https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-highlight.mp4)
+- **Complete Ecosystem Video Gallery (All 4 Projects):** [**Watch on Master Repository (`KD-2004/IdentityForge`)**](https://github.com/KD-2004/IdentityForge#live-demonstration-videos)
 
 ---
 
