@@ -2,4 +2,4 @@ line-length = 120
 target-version = "py312"
 
 [lint]
-ignore = ["B008"]
+ignore = ["B008", "EXE001"]

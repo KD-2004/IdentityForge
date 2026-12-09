@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "KD-2004/IdentityForge",
+    "url": "https://github.com/KD-2004/IdentityForge",
+    "commit": "7276f1915c1bdb8b80faebdb109b413b5f5ce4bd",
+    "tag": "v1.0.0",
+    "release_url": "https://github.com/KD-2004/IdentityForge/releases/tag/v1.0.0",
+    "assets": [
+      {
+        "name": "identityforge-enterprise-demo.mp4",
+        "size": 1464972,
+        "url": "https://github.com/KD-2004/IdentityForge/releases/download/v1.0.0/identityforge-enterprise-demo.mp4"
+      }
+    ]
+  },
+  {
+    "repo": "KD-2004/Identity360",
+    "url": "https://github.com/KD-2004/Identity360",
+    "commit": "d6027c1b88836e0ac948d673ce1843f7fa88fe14",
+    "tag": "v1.0.0",
+    "release_url": "https://github.com/KD-2004/Identity360/releases/tag/v1.0.0",
+    "assets": [
+      {
+        "name": "identity360-iga-demo.mp4",
+        "size": 2960882,
+        "url": "https://github.com/KD-2004/Identity360/releases/download/v1.0.0/identity360-iga-demo.mp4"
+      }
+    ]
+  },
+  {
+    "repo": "KD-2004/ZeroTrust-IAM",
+    "url": "https://github.com/KD-2004/ZeroTrust-IAM",
+    "commit": "66b9f2da15b8590c0cdc2d991d28889d56049fad",
+    "tag": "v1.0.0",
+    "release_url": "https://github.com/KD-2004/ZeroTrust-IAM/releases/tag/v1.0.0",
+    "assets": [
+      {
+        "name": "zerotrust-iam-demo.mp4",
+        "size": 1345086,
+        "url": "https://github.com/KD-2004/ZeroTrust-IAM/releases/download/v1.0.0/zerotrust-iam-demo.mp4"
+      }
+    ]
+  },
+  {
+    "repo": "KD-2004/PrivilegeGuard",
+    "url": "https://github.com/KD-2004/PrivilegeGuard",
+    "commit": "1d925d08114a56e7c7c5ff5bd7b11cf55143a82d",
+    "tag": "v1.0.0",
+    "release_url": "https://github.com/KD-2004/PrivilegeGuard/releases/tag/v1.0.0",
+    "assets": [
+      {
+        "name": "privilegeguard-pam-demo.mp4",
+        "size": 2029366,
+        "url": "https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-pam-demo.mp4"
+      }
+    ]
+  }
+]
